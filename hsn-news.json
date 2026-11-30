@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:24:06.629201+00:00",
+  "updated": "2026-11-30T19:36:33.341901+00:00",
   "sources": [
     "AP TOP 25 TEAMS",
     "CBS SPORTS",
@@ -9,7 +9,6 @@
     "IOWA",
     "IOWA STORYLINES",
     "KENTUCKY",
-    "KENTUCKY STORYLINES",
     "MEN BASKETBALL STORYLINES",
     "NCAA.COM",
     "NFL",
@@ -46,43 +45,13 @@
   ],
   "articles": [
     {
-      "headline": "Iowa Basketball: What Ben McCollum Sees From Purdue Ahead Of Matchup In West Lafayette",
-      "source": "IOWA STORYLINES",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONnhyQVdvMlgtTjJtQVo2cExEVUM5TGMzU2p4WnhMT2dSME8zdDdKTDhOQ08ycFVFeDFjQk9Sa2RHV2pfSW1IcjlFT0dNajdrMk9EY0prOXhCZFRleGpxWUhNT3gtSWJyVTA0LU1uTmdDdlkwYjIxeVd6MmxXS2Fpd2JOZFpBX01YQm90VmRuYWNReWUzZ0pGZEowN2RJekRud19RMl9qaVBDR19NNHphMHM3WUR4MlBOUnpNOE5na0I4MERLbzBzdmFQa1BuZXdmbHd3cW9STDdSb1NfVkRPSnhHdFhOM2c?oc=5",
-      "published": "2026-11-30T16:32:00+00:00",
-      "via": "aggregated",
-      "score": 117.4,
-      "breaking": false
-    },
-    {
-      "headline": "College Basketball Rankings: AP Poll Top 25 updated after Week 4 results, Feast Week changes",
-      "source": "TOP 25",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ09aampHTUhJTm85UUx2bTRMSXpRZDBRZk1TOWhyb0tsYXBCeDZQVFdZOWFIQUNkRHlOM19EY2pCZ2pPOFAwa1hXbWdGQTZpZzlUeWoxTndIYjBXZXhZWUpNamVlLVJYblNaWlZGUXplMW54Q2JtaUlIVUZyUTNING5uRHlCTnpsSnl4VVprQXlqWVFoa3dxZUxTZ2poV1hHTVhoa1lYWFhEbk9tZ2dzaWg2MjF3QQ?oc=5",
-      "published": "2026-11-30T18:03:35+00:00",
-      "via": "aggregated",
-      "score": 99.9,
-      "breaking": false
-    },
-    {
-      "headline": "Illinois Basketball Player Grades After Dominant Win Over Western Kentucky",
-      "source": "KENTUCKY",
-      "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXZRZnZIZGR4T1J1cnVxMVZueVFSSGFZU3BadGwzLTVlTWRlazNVMG1kZFcteDV0dG1fQk9Ec1ZvMm1XYlJYajljd1lnd1JSQjhqWXJpMWFzTTdjY1ZGbGxnNTFUX2RRVTJodHpsTFd3aC1iRG5CM1ZYSjJoU2RsbTZIcm4wZVh3dWU0eW8zTUd1LWpTaS1aN0haR0xhWW5Yekp2bHZWUnp5SHF5U1BUYTdQandDc3ZvVEJmTWJn?oc=5",
-      "published": "2026-11-28T18:33:50+00:00",
-      "via": "aggregated",
-      "score": 92.1,
-      "breaking": false
-    },
-    {
-      "headline": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll",
-      "source": "AP TOP 25 TEAMS",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5",
-      "published": "2026-11-30T16:53:47+00:00",
-      "via": "aggregated",
-      "score": 99.5,
+      "headline": "College basketball rankings: Louisville surges, Duke climbs, UConn slides in latest Coaches Poll top 25",
+      "source": "CBS SPORTS",
+      "category": "NCAA NEWS",
+      "url": "https://www.cbssports.com/college-basketball/news/coaches-poll-top-25-rankings-louisville-duke-uconn/",
+      "published": "2026-11-30T17:59:13+00:00",
+      "via": "direct",
+      "score": 103.5,
       "breaking": false
     },
     {
@@ -92,97 +61,37 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FcDRxNFdLTVR4eF9XQnRYVzNfRmFiVWpfV19NcHIzTFMxNjZBSHprZjBwZzBaOVhza3haQ0h2ZzRNcFNMS3JXWXpBN3JiUmg0dmk0dWc1cE5Gb0xnSTNRTkY2OHBYVGRjSEs1S2ZKX1NEbk1kMzJNdHY0R3djZ9IBfkFVX3lxTE5yM3o1TWJfS1ZqT2lBRlJ3S2NpUEF3aUpCLTVKNmFjU3hNekVvZGx4dUdRVkdfbkFsMFJIbUhWVWE1QktDVTRrVERJcjJSX3B4WERzMTExVGJpRnNhRjlIcXFjTlZQVG1xMHNFQm10ZVpGazZYcmZ0RmdHUlZmQQ?oc=5",
       "published": "2026-11-30T18:06:00+00:00",
       "via": "aggregated",
-      "score": 119.9,
+      "score": 119.5,
       "breaking": false
     },
     {
-      "headline": "How top 2027 men's basketball recruits fit with their new programs",
-      "source": "IOWA",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNmxmdzhIRE1sN18xWGJyd0x5U1ExLW1ySG0zdmZueDFnVFJQb0ZrYmhpZGRlWVJiY0ZGUHVIVEtVNnJ3MzF0VDliZGExSlJZSklsaDUwVEw1cTJOeHlVUHcwaGs4aTVBZF94dnBEMVlEZjlwWk5oNE9sbjZiR28weEJpVXlUbmxsdnE1Wm1xUHdHTFFFWkszUnQxTjlud1dZZkJzc0JVengxaENtbDlPMUh0cjVTM0otNjdHbGNEM3dJT041ZHZ6dEZrX1QwYWJI?oc=5",
-      "published": "2026-11-29T18:15:04+00:00",
-      "via": "aggregated",
-      "score": 111.9,
-      "breaking": false
-    },
-    {
-      "headline": "Who are the winningest NCAA basketball coaches of all time?",
+      "headline": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll",
       "source": "AP TOP 25 TEAMS",
       "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbFJ0dGxwdzh0TFhoandjQ3VzTVNRenNQNklWT3kwYmR4Yk9uVGJMYkpmMU1uY0FGVU12cklOa0NXQkRxbEc5VXJsZXpQR2Nzckp3ZUxyeUJnRWszTHp0OWtRUHZXZjFEakEtNjYwN3lQQXc1LUpYZFZZNkw4NkVIQ0ZXTW1BOVE1N0hEcjhhdEJ4enpwVnlETHRKb25LMm80NE4zZXhVX29OUEdDamc?oc=5",
-      "published": "2026-11-29T02:10:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5",
+      "published": "2026-11-30T18:55:35+00:00",
       "via": "aggregated",
-      "score": 98.6,
+      "score": 99.8,
       "breaking": false
     },
     {
-      "headline": "Video: Ben McCollum reacts to Iowa basketball's win over Prairie View A&M",
-      "source": "IOWA STORYLINES",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSXpxRzlWYkZKY3dnNmVhS1M4ZjdtNTJkOWxWWVdTSnpPeExuQVNZOHJUSlJsYl9DbzRobmtDcWMwTldqbm96dng0ZUwtVG9aR3dTYVoxOEh4Snl1cGVsa25QbmgxNDlpNXdPYkFtczdoeWNKVjlTM1VPUjItbVMyV1h3dVRaTzNSblZUU01OdWZKUVB0Rm8zcWJWVXlhWU9XalJoN21lWFlFNnluZDU5TGF2ZFk0TG1uS2dmZWtveG91MTdueUJsaXNoc3ZQSWN4c3VlbXRrZWtEZXZ0YXJIUTBKRHBjRElpdXY1NFl5VnllRDl4M1dF?oc=5",
-      "published": "2026-11-28T21:34:31+00:00",
-      "via": "aggregated",
-      "score": 93.1,
-      "breaking": false
-    },
-    {
-      "headline": "Men's college basketball rankings after Week 4: Updated Coaches Poll, AP Top 25",
-      "source": "TOP 25",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRWV5U0hGdU1ISnNwSUc5RnREUDVIX3BlTnVocDE5TDJQaDNmVmVzME40aGd3VENndUVFUE1HQnY4RXJ0VVZpckJXMjNHdzRTdGdPSEYxMnBvLVBqRjlfbXI3SHdldmhDQXZiLXZRc3BXQVUyb0paTGE2MDVGM2FhZWhtRkdJUlFtd0pVREhEcUVnMjhraXpSVzNkSnVQZGk1RVg4NXdGdGlmYUtPLUZVRjJlTGNxaHQ3aEpWUGVyeVc1MDg?oc=5",
-      "published": "2026-11-30T17:44:00+00:00",
-      "via": "aggregated",
-      "score": 111.8,
-      "breaking": false
-    },
-    {
-      "headline": "Fired EMU football coach Chris Creighton delivers emotional farewell",
-      "source": "COLLEGE FOOTBALL",
-      "category": "COLLEGE FOOTBALL",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONU12N01FWEJla3BSdVlObUc0bzd5Q1dSOElCMDAxWmMzOXdDbzhEay1MQWZXMTJtcExhWUMwcVBXU1FoMWRpRXN5SFpHS2lySUE5R3RrQU9rR3U3cE5HWExkTFY5WThpMENjRjUyOG5IRU5nWVVuWmM3a2dKSWdpTHBIdW05cjAwOV9WTmhuQXRmNmhzMVJMaTVYV3k?oc=5",
-      "published": "2026-11-30T13:20:25+00:00",
-      "via": "aggregated",
-      "score": 90.3,
-      "breaking": true
-    },
-    {
-      "headline": "AP Top 25 predictions: Who will rise, fall and enter the new men’s college basketball rankings?",
-      "source": "TOP 25",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGRhMkwzRHJvSzB5Z0c4Y3JIVVhOM0pjTXM1QnQzSXlpOENBa214RjJUaGRzaHRKTlRfR1VtMFlybGlZdkFfNXVhUGtTX3FyUDRGYVlOdUdHeHA5Smp3TzFFT3Z4eThwcFJkbEtHOFhhdWtWTjVvb2xyWkZwMWNOcXp0TGpNdUJtRU10a0lpVGtSSUVIc2JmU0VpZw?oc=5",
-      "published": "2026-11-30T13:00:28+00:00",
-      "via": "aggregated",
-      "score": 98.2,
-      "breaking": false
-    },
-    {
-      "headline": "Offseason Preview: UCLA Football's Biggest Transfer Needs",
-      "source": "COLLEGE FOOTBALL",
-      "category": "COLLEGE FOOTBALL",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3NuSnNpQ1FULUh1NThydHFJR2ZoeDhySVF1dUNudnpQR0xQdFFqemhsdTdDMFB6ZjdBcklibC1HZnBheS1kMXJvM1ZzdFJXclhZTl9OeEc1UmdPWVZoa3hST1Z4WFdkMUlfRE1iLWxOVEpJdnlkVXQ5TVlBYmpfaDZjVWtoOFJnczExNEhnVWdKUQ?oc=5",
-      "published": "2026-11-30T17:00:03+00:00",
-      "via": "aggregated",
-      "score": 91.5,
-      "breaking": false
-    },
-    {
-      "headline": "Joe Lunardi's Bracketology has the Kentucky Wildcats missing the NCAA Tournament",
-      "source": "AP TOP 25 TEAMS",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGFweWNPMEpYcEVpMlRNNGcya0FlUTVhYzMybmxFVFlkVHh4U1BsNEZfTDhVa0JYc0F0UEhPekNtTXZxQ3EyZzYyaDZhNE5UWWYwZl9mbUVUQXpmOHQ0dEk5c05pRG9mYTB3QjdrWER2OXBaTFN0MDRxR0tNenFUZXQwak0tdW11SVNzRUlaN18ybGFWY0xjSjhhSkRGUGFkWTN2UmxtZ2xKUzFmLTVFWTJTUVQzTTA?oc=5",
-      "published": "2026-11-27T19:02:39+00:00",
-      "via": "aggregated",
-      "score": 76.2,
-      "breaking": false
-    },
-    {
-      "headline": "Mark Pope buyout, contract details: How much it would cost Kentucky to fire coach after loss to Wichita State",
-      "source": "CBS SPORTS",
+      "headline": "Tennessee basketball ranking after Players Era 16",
+      "source": "MEN BASKETBALL STORYLINES",
       "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/mark-pope-buyout-contract-kentucky-coach/",
-      "published": "2026-11-28T19:23:27+00:00",
-      "via": "direct",
-      "score": 88.3,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEdhdS11S0JKUTNjU3h1QlRQck5JSHBneXRmdTEtYUpLNW55NURZVmdIUFFiUTVZczZRSk5sTFlfRjZuTUl0ZnVyOHY4S0R5bUxyd01YOVNSNndyOFJKbWMxdUZJWklRUkxlVmdyMmZuaU9EcURqT1d2SXF0aUFYaUNYU1RMRmFnV01wMzBrcWs2a0g0c3U3SmtMcVdCcFpETlB6MkdVQTVNUl82Si0wNk5hUQ?oc=5",
+      "published": "2026-11-30T19:01:03+00:00",
+      "via": "aggregated",
+      "score": 91.8,
+      "breaking": false
+    },
+    {
+      "headline": "2026 college basketball top 25 rankings, AP Top 25 after Week 4",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenZNWDhqZ25qbWx0cUMyQ0RQZjFTREx4NFFWMU8xZEYyQnZsS3JOVy1sZm9ic0QybVRmM0Jkb2lQQUxHY1FTUVBGVmx1V1lBQUFWYVVyQVg3NFdpUVhOQ0lZTnBLMkxaSldVeXVHbDNIQjl2bE80U2tZY3dweFl4VG5fcE5MX184c3d3anMxbkFHakZsbDRTMTVyVEduWEMtai1xUXZR?oc=5",
+      "published": "2026-11-30T18:24:14+00:00",
+      "via": "aggregated",
+      "score": 99.6,
       "breaking": false
     },
     {
@@ -192,107 +101,27 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ3R3TXl2S1JmS0F0X1JMRERtNG1wMWhzZHJreWlQTEc5SWtyRi1VU014S0FwS09RV3JVM1Y4WGFIdTE4SlAwS1Z1VlN0S0xVY1VVUXVLOUF6ZTYwSVcwcm5GV1RYbUJSbjRJZTBZV0FDdnZXTXUtSGVxbzFSUy12bWZGRHVBVzh2RndzNkNEVTNGanVmSjVzRVhlSTJzUnJjdVNNTGZKRHNuc21lWEtubzFob0FkUGdnREdwQXRSNkdzRkRU?oc=5",
       "published": "2026-11-29T07:05:19+00:00",
       "via": "aggregated",
-      "score": 96.2,
+      "score": 95.8,
       "breaking": false
     },
     {
-      "headline": "Samsel Racing wins Its First NHRA Championship After 27 Years with Jamie Noonan",
-      "source": "RACING",
-      "category": "RACING",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV0d1MkZPcW5tb1I2MHZfeEpDVmh5aDlQTENHQ0pELVJWWXR6WXBGWWVJd0NZWHFqY1FzM3Z0MV91bmtUTkVVTXpOMlM2SHZKbDIwRTJvcUZ1VHlVOGxra29jS2dhbXN1VDZMLXNTU2tGMEhKX1FxWm1BRzRISkt4NG1RcmQyZzF2U2FxZTZKT1V0UklIdkpmU3ZIVkc1eGNHM3k0SnJYeHdwa2ctVkNvZFAtbw?oc=5",
-      "published": "2026-11-30T17:07:07+00:00",
-      "via": "aggregated",
-      "score": 91.6,
-      "breaking": false
-    },
-    {
-      "headline": "Video: Ben McCollum previews Iowa basketball's matchup with Purdue",
-      "source": "IOWA STORYLINES",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdnNsUjQ2UWtiR29XdkI5WjBNYk9zYzlkdjFtU3RBb2FJczZXYl82Q0F0eTAtSmNzY3BtTHBQWHBYUFdYaDFFbjNsUk45QjE2QVVRMHJMN29pMjU3REpUR0VDQ0t1elhyTDU0X0ctLUNEbU9ndnRrS1JFMXJZZlV3T2FhUEQwYVVjdHhUbUZHZ0RmSVFFNEFEZE1fbzJySWd2Y1FNb3E2ME9yQ2xVR25oc2lQaWlCV2VlQ3NmMGhPTEU3RlhyamxFZktVTlNmNFhWeEgwTFprTjZfSVYwNXQ3TmxkUElHTDR5UHpkY1NlSQ?oc=5",
-      "published": "2026-11-30T15:34:12+00:00",
-      "via": "aggregated",
-      "score": 117.1,
-      "breaking": false
-    },
-    {
-      "headline": "Texas Division 1 College Basketball Top 10 Initial Power Ranking",
-      "source": "AP TOP 25 TEAMS",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlg3eDVNMERYeDIxN3E5Uzg0TEhKNG1TNHlycGlFTm02djdOc3VpSnI2VV96UjIwMlkyZkQ3QzlvQlI4TkZJMEMzT3dDRkNRVEZZZ0FoSWZLLTdPRUxJcEpoOU9Sc2pCNzNvMUgzVmNKTTdaTXlqVHZxLTVyLWV1Zno4SmdfVjBOdlBpeUxqQzRheTJIMzJKLW1JeWF6Z1ZEQ25kSnRCTW9XVEoyRVhBZ05B?oc=5",
-      "published": "2026-11-28T19:29:06+00:00",
-      "via": "aggregated",
-      "score": 84.4,
-      "breaking": false
-    },
-    {
-      "headline": "St. John’s men’s basketball gets gritty win over Iowa State in their Players Era Festival finale",
-      "source": "IOWA",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGhFM1lyU211ejBZb0h6LTVPdm5GdnhfNjVnUFM2Sl9hdW5Dd295VmZNei0zMzhOZmZIeG9RaG5DVDZLWDZvWHQ2empiRk1VdXVVT0VwQll4UU41VnhGTzNiOEZKeEJoOEI1cUJCS2kzd2N5d3BjekIxLWprbGN5NHVWd1hjVm9hSGUxNTJlVmpyZTR1VXhsdTItS3hmaEo4aUZhTkx6UG5SbXhIMTlHVTczZHV4VnVvN01BU0JNekMzY1ZJb0o2ZFp1WFdBOC1sbTA4UGZJMkRCd2loVGo5b0FkVnhGbm5KSUZKWEtiZlBrSnJxM2RXcFFwZVo?oc=5",
-      "published": "2026-11-28T02:18:00+00:00",
-      "via": "aggregated",
-      "score": 86.6,
-      "breaking": false
-    },
-    {
-      "headline": "“No Reason to Play Basketball at Kentucky”: Dan Dakich Rips Mark Pope’s Squad as Wildcats Lose to Wichita State in Major OT Upset",
-      "source": "AP TOP 25 TEAMS",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3RmSGFRVktfM0p1MGl4dmUwQjhSbkJmX0FMRlpKZTBoY2s5dmNTOGcyazhyWG5JcGk5bVZVck1ZNVkyN3BSa0pjMVZBcmVIZ2s2MVNnNEREUmhycTF1OHlhYWd1XzBhczhkdHhZLXpkQ3J5R1NGNGlMeEV6NHIxZjYyclRCN3Uxck0tRnBhd2EzQzQyN2JoNGV6NHhnaVJSUnlDYnJKRUJRYk0?oc=5",
-      "published": "2026-11-28T23:09:22+00:00",
-      "via": "aggregated",
-      "score": 97.6,
-      "breaking": false
-    },
-    {
-      "headline": "Illinois' Andrej Stojakovic played through illness in win over Western Kentucky basketball",
+      "headline": "Kentucky basketball coach Mark Pope booed off court after Wichita State loss",
       "source": "KENTUCKY",
       "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0FiYWVWbGlxdDlNaDJaeTlXREhOV0RBN3owbFBudFl5cE94eEJ0UWpxZHd6TTBPM2hMM2JWZzJwdlJBSnljeVN1LUxJRkM5WUxZOXdKdGZUM3ZRdGVLNVJlb3l1eDFtZzQ3cFJOMFJsQjFEUEJZblJHbGFFNGFwQkVwX0kwYmNCSUFQZWhuNTEzMG9jSUlDandjdEZyWndtTC1FVXlMM082Zw?oc=5",
-      "published": "2026-11-28T10:32:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTRCLWFCdmdndVhLRU4tS0xJWTJ2WUZncmthcTJ5MjJneTF4MmstNEx3T3A4NnFXdWpWQ09tNy1aTUwwdHUyczlZeWkxcXJHVVhqNENXQ2tXdnJ2SzIzUmNIcE4xMnk1QzIyVVp6YV9RUXBvVDV0NkVuQWtyYzV1a2hvT3JOcDlDYnJRMHJyalR1RG1TMWt6a0hicFFKbHlR?oc=5",
+      "published": "2026-11-28T14:40:36+00:00",
       "via": "aggregated",
-      "score": 89.4,
+      "score": 102.4,
       "breaking": false
     },
     {
-      "headline": "Tomorrow's Top 25 Today: Louisville, Duke back in top 10; UConn, UCLA drop in college basketball rankings",
-      "source": "CBS SPORTS",
-      "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-ap-top-25-poll-prediction-duke-louisville-uconn-ucla/",
-      "published": "2026-11-30T05:26:16+00:00",
-      "via": "direct",
-      "score": 87.7,
-      "breaking": false
-    },
-    {
-      "headline": "WATCH: WSU men’s basketball coach Paul Mills discusses Kentucky win, William Berg and more",
-      "source": "KENTUCKY",
-      "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXZ5di14cXltQ0xHZ0dlNmh2RzBCbWVPTVNXUXdyVXhaZ3ctb3NPZkR4ZmMwbDJScDVMdHpPN3EtMm9US1Q2VFI2STVkTFZJcVJuQTZTcGhsWXFPRVg5VXh5RHRrdk0wYmtvZkFuZ1F3TGVmbGdlNzZVSlVHcDVoaEpVbjZQb2xJTVZ2NWpYOV82SVpJSnJFZ3lzUHJWNGloZS15d1RTcFpaZWR1UTNFb29vYW5HUnPSAcsBQVVfeXFMTjRfR09LZmJhWUpTQk43YVNZekllZ2s5WTc0R2dIOGJIcmNfUV91czRyaFhEbUJFSUlQYnZTWV85Y19oZ3NreXlRR1VZd05aWUlJUHZaODV1c3FDUmtrZjcxNllMZnI2X0FnOEthUnhhamNlZGxIeUtRMlc5V3gxS1V6MXNzOWw5U3FBc0owS25CcU5hOXJUbm56blZjXzhCNXRjamRmYjdpa3RIYm8tSmx1aHE3MG1UU2gwNVg0T3B4cEx3N1MtTG0talU?oc=5",
-      "published": "2026-11-30T03:23:00+00:00",
+      "headline": "Indiana basketball reaches highest ranking of Darian DeVries era",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSDdybmhMVXVFcWdkRUE4cUVCemhxR0ZST29nYmdTcHRMVGhfX3BnaExpdVBFUUNGSXRUTXRseExiaDY5WlV4TnBQZVN2TTAzNUV2WjBWS3dDTXhFLUZxVjZHYlNUS2NkWVg3ZXpPRUdEeWNmX2hkb25GVVhxTzNTSGduc2diMExFbUxRU181RWl6aUQ4SXh4bGhSZ1FHcllDTVFucklnMXhaOUpkTFFxZHpPRU1Gdw?oc=5",
+      "published": "2026-11-30T18:47:55+00:00",
       "via": "aggregated",
-      "score": 115.0,
-      "breaking": false
-    },
-    {
-      "headline": "NFL Coach Says It'll Be 'A Commonly Held Belief' Aaron Rodgers 'Tried to Do it the Right Way'",
-      "source": "NFL",
-      "category": "NFL",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUkRrUnctdTE2cGh4VFh0SkhXQjZDYTZCQTkyVXdzMWlvaVRMRHhlNHhKdklZODNrRVZjWmNSN0NyR2xIY2dVNjl2ODJPUGVyQkxWNzFzY0Q5NjRxWUh6Rk1aTTRITEVoMHBjRFBMd3VnOFhLOEZaZmVDTWIxV195RS1ybHg0anJEMUZGRDhWcU9yaFVEeXdGdXlSazE2VGtkMFJxd2VTZS1kVklpMXk5RW5YZjcyV2oxclRiUnoxaDN6QQ?oc=5",
-      "published": "2026-11-30T17:20:32+00:00",
-      "via": "aggregated",
-      "score": 91.6,
-      "breaking": false
-    },
-    {
-      "headline": "College basketball rankings: Houston races out to 8-0 start, holds on to No. 1 spot",
-      "source": "CBS SPORTS",
-      "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-houston-top-25-and-1-updated/",
-      "published": "2026-11-30T16:19:39+00:00",
-      "via": "direct",
-      "score": 91.3,
+      "score": 99.7,
       "breaking": false
     },
     {
@@ -302,7 +131,77 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZU01WXNYYmpSaGY1eXNrM0Ewd2xjTGdXQVFyTWpnQm1TaUQ0eVpoZkliVWN6XzUyZUItdmpxVDNnaC1yd0VYbzl3ODZ2SE9Celo5NGsxTzFwbFRwaEUtRlB2TjJjODNUVGdTam9FQ0pFQVJEcDRMMEJSMmFMT1RvbFFib1ozbnBiZ0EtM1VvUTl3V2pxdXB1SEV5Z3ZLcmxjdWZN?oc=5",
       "published": "2026-11-28T10:32:15+00:00",
       "via": "aggregated",
-      "score": 101.4,
+      "score": 101.0,
+      "breaking": false
+    },
+    {
+      "headline": "Where LSU basketball ranks in latest AP Poll",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3lMeXJxOWJRaDVyX3QyTTk2MllldHM3cW1YUUVteHlxOG5HZ01LaHVBMVlRYnZ1T2w1QUJ5QUtlYUdHMWhHRzdXX29fQk5DOVg5c3dmbzZ3cnpITjMtQkRMcFB0UVZaZUw1YzBiVmZKazJVNG9aUENyY2llak9vZUtoMnYtWlFIbVpkVWQ0a1Nac3VWX3RBQUNrSzNVWmd0VnFJdVR3MlIwdw?oc=5",
+      "published": "2026-11-30T19:09:40+00:00",
+      "via": "aggregated",
+      "score": 99.9,
+      "breaking": false
+    },
+    {
+      "headline": "Iowa Basketball: What Ben McCollum Sees From Purdue Ahead Of Matchup In West Lafayette",
+      "source": "IOWA STORYLINES",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONnhyQVdvMlgtTjJtQVo2cExEVUM5TGMzU2p4WnhMT2dSME8zdDdKTDhOQ08ycFVFeDFjQk9Sa2RHV2pfSW1IcjlFT0dNajdrMk9EY0prOXhCZFRleGpxWUhNT3gtSWJyVTA0LU1uTmdDdlkwYjIxeVd6MmxXS2Fpd2JOZFpBX01YQm90VmRuYWNReWUzZ0pGZEowN2RJekRud19RMl9qaVBDR19NNHphMHM3WUR4MlBOUnpNOE5na0I4MERLbzBzdmFQa1BuZXdmbHd3cW9STDdSb1NfVkRPSnhHdFhOM2c?oc=5",
+      "published": "2026-11-30T16:32:00+00:00",
+      "via": "aggregated",
+      "score": 117.0,
+      "breaking": false
+    },
+    {
+      "headline": "Men's college basketball rankings after Week 4: Updated Coaches Poll, AP Top 25",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRWV5U0hGdU1ISnNwSUc5RnREUDVIX3BlTnVocDE5TDJQaDNmVmVzME40aGd3VENndUVFUE1HQnY4RXJ0VVZpckJXMjNHdzRTdGdPSEYxMnBvLVBqRjlfbXI3SHdldmhDQXZiLXZRc3BXQVUyb0paTGE2MDVGM2FhZWhtRkdJUlFtd0pVREhEcUVnMjhraXpSVzNkSnVQZGk1RVg4NXdGdGlmYUtPLUZVRjJlTGNxaHQ3aEpWUGVyeVc1MDg?oc=5",
+      "published": "2026-11-30T18:28:00+00:00",
+      "via": "aggregated",
+      "score": 111.6,
+      "breaking": false
+    },
+    {
+      "headline": "WATCH: WSU men’s basketball coach Paul Mills discusses Kentucky win, William Berg and more",
+      "source": "KENTUCKY",
+      "category": "KENTUCKY",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXZ5di14cXltQ0xHZ0dlNmh2RzBCbWVPTVNXUXdyVXhaZ3ctb3NPZkR4ZmMwbDJScDVMdHpPN3EtMm9US1Q2VFI2STVkTFZJcVJuQTZTcGhsWXFPRVg5VXh5RHRrdk0wYmtvZkFuZ1F3TGVmbGdlNzZVSlVHcDVoaEpVbjZQb2xJTVZ2NWpYOV82SVpJSnJFZ3lzUHJWNGloZS15d1RTcFpaZWR1UTNFb29vYW5HUnPSAcsBQVVfeXFMTjRfR09LZmJhWUpTQk43YVNZekllZ2s5WTc0R2dIOGJIcmNfUV91czRyaFhEbUJFSUlQYnZTWV85Y19oZ3NreXlRR1VZd05aWUlJUHZaODV1c3FDUmtrZjcxNllMZnI2X0FnOEthUnhhamNlZGxIeUtRMlc5V3gxS1V6MXNzOWw5U3FBc0owS25CcU5hOXJUbm56blZjXzhCNXRjamRmYjdpa3RIYm8tSmx1aHE3MG1UU2gwNVg0T3B4cEx3N1MtTG0talU?oc=5",
+      "published": "2026-11-30T03:23:00+00:00",
+      "via": "aggregated",
+      "score": 114.6,
+      "breaking": false
+    },
+    {
+      "headline": "How top 2027 men's basketball recruits fit with their new programs",
+      "source": "IOWA",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNmxmdzhIRE1sN18xWGJyd0x5U1ExLW1ySG0zdmZueDFnVFJQb0ZrYmhpZGRlWVJiY0ZGUHVIVEtVNnJ3MzF0VDliZGExSlJZSklsaDUwVEw1cTJOeHlVUHcwaGs4aTVBZF94dnBEMVlEZjlwWk5oNE9sbjZiR28weEJpVXlUbmxsdnE1Wm1xUHdHTFFFWkszUnQxTjlud1dZZkJzc0JVengxaENtbDlPMUh0cjVTM0otNjdHbGNEM3dJT041ZHZ6dEZrX1QwYWJI?oc=5",
+      "published": "2026-11-29T18:15:04+00:00",
+      "via": "aggregated",
+      "score": 111.5,
+      "breaking": false
+    },
+    {
+      "headline": "Who are the winningest NCAA basketball coaches of all time?",
+      "source": "AP TOP 25 TEAMS",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbFJ0dGxwdzh0TFhoandjQ3VzTVNRenNQNklWT3kwYmR4Yk9uVGJMYkpmMU1uY0FGVU12cklOa0NXQkRxbEc5VXJsZXpQR2Nzckp3ZUxyeUJnRWszTHp0OWtRUHZXZjFEakEtNjYwN3lQQXc1LUpYZFZZNkw4NkVIQ0ZXTW1BOVE1N0hEcjhhdEJ4enpwVnlETHRKb25LMm80NE4zZXhVX29OUEdDamc?oc=5",
+      "published": "2026-11-29T02:10:00+00:00",
+      "via": "aggregated",
+      "score": 98.2,
+      "breaking": false
+    },
+    {
+      "headline": "College basketball rankings: Louisville makes massive jump in AP Top 25 poll, UConn drops after loss to Duke",
+      "source": "CBS SPORTS",
+      "category": "NCAA NEWS",
+      "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-louisville-ap-top-25-poll-uconn-duke/",
+      "published": "2026-11-30T18:29:13+00:00",
+      "via": "direct",
+      "score": 91.6,
       "breaking": false
     },
     {
@@ -312,7 +211,7 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvb0JLTWxCUW9wQ0ZxVkppTENOT3l4MjlJNHZfc3V4T3Frckg1cWo3cEpFZTR1TzhRQUVFV21qRnNJbzYwUmxlbXI1bEM1RXVWMHhjRnJfZXNkc1pPM1pfbzJVRzdoNUls?oc=5",
       "published": "2026-11-30T16:27:20+00:00",
       "via": "aggregated",
-      "score": 91.4,
+      "score": 90.9,
       "breaking": false
     },
     {
@@ -322,37 +221,137 @@
       "url": "https://www.cbssports.com/college-basketball/news/beckham-black-commitment-texas-longhorns-sean-miller-no-1-2027-recruting/",
       "published": "2026-11-29T02:00:32+00:00",
       "via": "direct",
-      "score": 90.5,
+      "score": 90.1,
       "breaking": false
     },
     {
-      "headline": "Iowa Basketball: Evaluating How Every Player Performed In The 88-47 Win Over Prairie View A&M",
-      "source": "IOWA",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3FqX1dkZF80TDF0T24yRGVVUzJHMFZheE9QWExONW5VWW5NYUs3UXRCRE9qck0wNmZHVTRWOE1LcE5SWENGMldXQzZqS2Zwb2FMTFk1MTJ2RmZzLThLcnBOc0xTZG1fSnNseV9xSEdFaGtmMGlITjJUd0RuMUhPLUVDNV9iMUhHSTdwcjBBSl93WEFJb204ZzByekxTSEFlOVVzYkRqZGN4akxzZVk1MmIxS1ZpbEFPRnFqQjBJZUZ0WGt1NVFoSVpn?oc=5",
-      "published": "2026-11-28T19:18:00+00:00",
+      "headline": "Michigan basketball holds place near top of rankings",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0daZG45TWk5VXZHU0FYUl9MSGJFaGxCeUJhRjNkVlJrQUQwUm5jOVhITTh6NzVXS2JTMDByUGJWdGtFUUxVUEM5MGpyR1hKY0stNUhLOGpNdDJ1RzVqUjJEQ0ZYNmZRUUdoanVsWTlOTVFsUno1RjMtcE9nX2VNa2lTWWlQeUx0NlNXWXB5VmxZQUtXSHlPa1FsdjJNUTRmd0JEcW9NSk1zWFAwTjRmUg?oc=5",
+      "published": "2026-11-30T18:05:26+00:00",
       "via": "aggregated",
-      "score": 92.3,
+      "score": 99.5,
       "breaking": false
     },
     {
-      "headline": "College basketball rankings: Creighton enters Top 25 And 1, sets up Players Era title matchup with Louisville",
+      "headline": "Fired EMU football coach Chris Creighton delivers emotional farewell",
+      "source": "COLLEGE FOOTBALL",
+      "category": "COLLEGE FOOTBALL",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONU12N01FWEJla3BSdVlObUc0bzd5Q1dSOElCMDAxWmMzOXdDbzhEay1MQWZXMTJtcExhWUMwcVBXU1FoMWRpRXN5SFpHS2lySUE5R3RrQU9rR3U3cE5HWExkTFY5WThpMENjRjUyOG5IRU5nWVVuWmM3a2dKSWdpTHBIdW05cjAwOV9WTmhuQXRmNmhzMVJMaTVYV3k?oc=5",
+      "published": "2026-11-30T13:20:25+00:00",
+      "via": "aggregated",
+      "score": 89.9,
+      "breaking": true
+    },
+    {
+      "headline": "AP Top 25 predictions: Who will rise, fall and enter the new men’s college basketball rankings?",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGRhMkwzRHJvSzB5Z0c4Y3JIVVhOM0pjTXM1QnQzSXlpOENBa214RjJUaGRzaHRKTlRfR1VtMFlybGlZdkFfNXVhUGtTX3FyUDRGYVlOdUdHeHA5Smp3TzFFT3Z4eThwcFJkbEtHOFhhdWtWTjVvb2xyWkZwMWNOcXp0TGpNdUJtRU10a0lpVGtSSUVIc2JmU0VpZw?oc=5",
+      "published": "2026-11-30T13:00:28+00:00",
+      "via": "aggregated",
+      "score": 97.8,
+      "breaking": false
+    },
+    {
+      "headline": "College basketball rankings: Houston races out to 8-0 start, holds on to No. 1 spot",
       "source": "CBS SPORTS",
       "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-creighton-enters-top-25-and-1/",
-      "published": "2026-11-28T17:14:12+00:00",
+      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-houston-top-25-and-1-updated/",
+      "published": "2026-11-30T16:19:39+00:00",
       "via": "direct",
-      "score": 85.6,
+      "score": 90.9,
       "breaking": false
     },
     {
-      "headline": "NASCAR's most hated driver called a 'hack' and 'moron' after controversial offseason move & Hooters Gianna!",
+      "headline": "Officials Step In After NASCAR Champion’s Heated Post-Race Confrontation",
       "source": "RACING",
       "category": "RACING",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzNpSzh2Q0VLMWhUMlZMX1ZRdEdkNjJya1czd3RpTWlNMnVzZzRoenkyWU5tcGdUbFVaYzExU0tsTHM0TTRxck5Pc3BpY2d1SllIRFNSc19obWFRRUVzb2tiVEU4M2RpTzV0U25xM0xJWTFmLWhaQ1FmYl9xdS1NY2wtMFRwb1B0X1RPelBCYkFsRGdfcVN3OE13TllscnNPQjZYRDRKLUtEQTRsWG04dGFlcVVWR19Id3FYNmpySDFrckRx?oc=5",
-      "published": "2026-11-30T14:27:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc2VmSERmN29RdXozZnQzUFNxaG94NVhFYVRLRTJicWRURTlpLVpZTUg3MkUyaGQ2azU1bEtiblBWMXZERlpHVjZwRklvdEFBZHUzRUgzM2h5ZGZJaXpNQmN0cFc3blpCLWpJV0YxSXhOVkVhWW5iRkgwSWJITVh4S1R4YXpPNDY3SEpF?oc=5",
+      "published": "2026-11-30T19:21:16+00:00",
+      "via": "aggregated",
+      "score": 91.9,
+      "breaking": false
+    },
+    {
+      "headline": "Video: Ben McCollum reacts to Iowa basketball's win over Prairie View A&M",
+      "source": "IOWA STORYLINES",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSXpxRzlWYkZKY3dnNmVhS1M4ZjdtNTJkOWxWWVdTSnpPeExuQVNZOHJUSlJsYl9DbzRobmtDcWMwTldqbm96dng0ZUwtVG9aR3dTYVoxOEh4Snl1cGVsa25QbmgxNDlpNXdPYkFtczdoeWNKVjlTM1VPUjItbVMyV1h3dVRaTzNSblZUU01OdWZKUVB0Rm8zcWJWVXlhWU9XalJoN21lWFlFNnluZDU5TGF2ZFk0TG1uS2dmZWtveG91MTdueUJsaXNoc3ZQSWN4c3VlbXRrZWtEZXZ0YXJIUTBKRHBjRElpdXY1NFl5VnllRDl4M1dF?oc=5",
+      "published": "2026-11-28T21:34:31+00:00",
+      "via": "aggregated",
+      "score": 92.7,
+      "breaking": false
+    },
+    {
+      "headline": "Texas Division 1 College Basketball Top 10 Initial Power Ranking",
+      "source": "AP TOP 25 TEAMS",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlg3eDVNMERYeDIxN3E5Uzg0TEhKNG1TNHlycGlFTm02djdOc3VpSnI2VV96UjIwMlkyZkQ3QzlvQlI4TkZJMEMzT3dDRkNRVEZZZ0FoSWZLLTdPRUxJcEpoOU9Sc2pCNzNvMUgzVmNKTTdaTXlqVHZxLTVyLWV1Zno4SmdfVjBOdlBpeUxqQzRheTJIMzJKLW1JeWF6Z1ZEQ25kSnRCTW9XVEoyRVhBZ05B?oc=5",
+      "published": "2026-11-28T19:29:06+00:00",
+      "via": "aggregated",
+      "score": 84.0,
+      "breaking": false
+    },
+    {
+      "headline": "Video: Ben McCollum previews Iowa basketball's matchup with Purdue",
+      "source": "IOWA STORYLINES",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdnNsUjQ2UWtiR29XdkI5WjBNYk9zYzlkdjFtU3RBb2FJczZXYl82Q0F0eTAtSmNzY3BtTHBQWHBYUFdYaDFFbjNsUk45QjE2QVVRMHJMN29pMjU3REpUR0VDQ0t1elhyTDU0X0ctLUNEbU9ndnRrS1JFMXJZZlV3T2FhUEQwYVVjdHhUbUZHZ0RmSVFFNEFEZE1fbzJySWd2Y1FNb3E2ME9yQ2xVR25oc2lQaWlCV2VlQ3NmMGhPTEU3RlhyamxFZktVTlNmNFhWeEgwTFprTjZfSVYwNXQ3TmxkUElHTDR5UHpkY1NlSQ?oc=5",
+      "published": "2026-11-30T15:34:12+00:00",
+      "via": "aggregated",
+      "score": 116.7,
+      "breaking": false
+    },
+    {
+      "headline": "NASCAR Cup Series: 2027 championship odds",
+      "source": "RACING",
+      "category": "RACING",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CbFk3VnlRWFpOdTVMTG00azEybF9nWFAtRUE5eVJ2ODJNRmtLRUU4RGNoaU55RmFGUktJRFRoSC1RZXljZ1RfNDlSLXVYRmVkaVQyZmVnNkJyV29QdU9iZ1p1cmRJUDJmSWU2bW5MNjJfOGkySjhhWlp3?oc=5",
+      "published": "2026-11-30T15:49:59+00:00",
       "via": "aggregated",
       "score": 90.7,
+      "breaking": false
+    },
+    {
+      "headline": "College Basketball Rankings: AP Poll Top 25 updated after Week 4 results, Feast Week changes",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVnljbkgzNEhUWHMtbG9RbUJwRXZ1dXBYeDNsZXpjOFdieEhUR18yZjR0NnA4Y01mODk4a3Q0Vi1jT2ZIa0ZzQ1Qyck0tbTM1SjRIUzNCdGw3NGZPbWRMbXEyQnQxdTJMUWdUUkFKSEhHT01qOU4wb25iNnlzX2tNQldkSVc2U1I3YzFPdTB5QlQ1dVVXRk92TmpNWExRRjUyQTlJSy13VUozZFpjV2gxWVVONGVYcVU?oc=5",
+      "published": "2026-11-30T18:03:02+00:00",
+      "via": "aggregated",
+      "score": 99.5,
+      "breaking": false
+    },
+    {
+      "headline": "Tomorrow's Top 25 Today: Louisville, Duke back in top 10; UConn, UCLA drop in college basketball rankings",
+      "source": "CBS SPORTS",
+      "category": "NCAA NEWS",
+      "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-ap-top-25-poll-prediction-duke-louisville-uconn-ucla/",
+      "published": "2026-11-30T05:26:16+00:00",
+      "via": "direct",
+      "score": 87.3,
+      "breaking": false
+    },
+    {
+      "headline": "Auburn-built: Mechanical engineering alum is lead engineer for NASCAR championship team",
+      "source": "RACING",
+      "category": "RACING",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcV9LLWtILWtlakVOYlJxam1VMk85SWNWaWk0NkhfWFBLTnJzbmpxRnBaSHBRRy1POXAtU1N6bUwxMTRyTFByS2wzYXNRNHRZSm1wRDh6REVhRWFkOHZwY2ZFS01lMmMzSkg1clBOY0pQc3dDZlJNMS1yRGZYNXNfT3hUSHc4VFNCU1B5SDlDSUI3aTNEMHpYaFF4UkRyU2tiUXFrS3JNcnNiVXRY?oc=5",
+      "published": "2026-11-30T16:11:59+00:00",
+      "via": "aggregated",
+      "score": 90.9,
+      "breaking": false
+    },
+    {
+      "headline": "‘This May Be the End’ — Ex-NFL HC Raises Concerns Over Deshaun Watson’s Browns Future Following Devastating Week 12 Injury",
+      "source": "NFL",
+      "category": "NFL",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LMDZYOGdBdDJZYjZDSXY1VFNKcXJjQTJJOVBYdldmcHFmeVhwdm40UzZRUHFrV3Nnb3VhMWJfMFl3R0NVN0tjajVsWDlRb0J2bG5OMnNFRmo5OUJSTVp2dUhsakFScmtUZlF0Nndyd2cxZXJOTXZmU3RB?oc=5",
+      "published": "2026-11-30T16:37:10+00:00",
+      "via": "aggregated",
+      "score": 91.0,
       "breaking": false
     },
     {
@@ -362,17 +361,17 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYXhFdHJPVGlZVzZUQWJpSzZpaV96ZFhEUmp6Y3lKRTBlUkNFXzlJMjFvZVVZRTdiYzBOTUdwbnFpMUhhOUtZUUFuNDlVV3EteGZ5bGRlRHBMUFNqWDVTZDNRX1hWemlPVzFvVmpMemZlYVRKdXNway13RDV1ZmVweUd5SVZvNm1uYXJoUkVJaVgwdEZ3ZHlFTjdpUExfYWdQU3ZXdHEtaDdKc1BR?oc=5",
       "published": "2026-11-28T07:24:00+00:00",
       "via": "aggregated",
-      "score": 80.3,
+      "score": 79.9,
       "breaking": false
     },
     {
-      "headline": "College basketball rankings: Biggest surprise this season? The 8-0 Pitt Panthers make Top 25 And 1 debut",
-      "source": "CBS SPORTS",
-      "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-8-0-pitt-panthers-top-25-and-1-debut/",
-      "published": "2026-11-27T19:00:20+00:00",
-      "via": "direct",
-      "score": 68.2,
+      "headline": "St. John’s men’s basketball gets gritty win over Iowa State in their Players Era Festival finale",
+      "source": "IOWA",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGhFM1lyU211ejBZb0h6LTVPdm5GdnhfNjVnUFM2Sl9hdW5Dd295VmZNei0zMzhOZmZIeG9RaG5DVDZLWDZvWHQ2empiRk1VdXVVT0VwQll4UU41VnhGTzNiOEZKeEJoOEI1cUJCS2kzd2N5d3BjekIxLWprbGN5NHVWd1hjVm9hSGUxNTJlVmpyZTR1VXhsdTItS3hmaEo4aUZhTkx6UG5SbXhIMTlHVTczZHV4VnVvN01BU0JNekMzY1ZJb0o2ZFp1WFdBOC1sbTA4UGZJMkRCd2loVGo5b0FkVnhGbm5KSUZKWEtiZlBrSnJxM2RXcFFwZVo?oc=5",
+      "published": "2026-11-28T02:18:00+00:00",
+      "via": "aggregated",
+      "score": 86.2,
       "breaking": false
     },
     {
@@ -382,17 +381,37 @@
       "url": "https://www.cbssports.com/college-basketball/news/updated-rankings-louisville-players-era-16-top-25-and-1/",
       "published": "2026-11-29T17:09:15+00:00",
       "via": "direct",
-      "score": 83.6,
+      "score": 83.2,
       "breaking": false
     },
     {
-      "headline": "'Hold On, **** Me': NFL Coach Claps Back At Reporter Who Interrupted Him At Presser",
-      "source": "NFL",
-      "category": "NFL",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1d0ktUm5VLWNyNktqYmZwLTAzTER0eHFJOEhOaTFOUEJSSEpfY2RZcnREN1hJZGtIM1RHYU9NeUVnWGVvSDVwNTEwemZEMVlsLVBRWjBUaTZINUc1Y1VVVlQyUmY5R1FxeFNKQi1raXpydlFk?oc=5",
-      "published": "2026-11-30T17:22:50+00:00",
+      "headline": "Iowa Basketball: Evaluating How Every Player Performed In The 88-47 Win Over Prairie View A&M",
+      "source": "IOWA",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3FqX1dkZF80TDF0T24yRGVVUzJHMFZheE9QWExONW5VWW5NYUs3UXRCRE9qck0wNmZHVTRWOE1LcE5SWENGMldXQzZqS2Zwb2FMTFk1MTJ2RmZzLThLcnBOc0xTZG1fSnNseV9xSEdFaGtmMGlITjJUd0RuMUhPLUVDNV9iMUhHSTdwcjBBSl93WEFJb204ZzByekxTSEFlOVVzYkRqZGN4akxzZVk1MmIxS1ZpbEFPRnFqQjBJZUZ0WGt1NVFoSVpn?oc=5",
+      "published": "2026-11-28T19:18:00+00:00",
       "via": "aggregated",
-      "score": 91.7,
+      "score": 91.9,
+      "breaking": false
+    },
+    {
+      "headline": "Offseason Preview: UCLA Football's Biggest Transfer Needs",
+      "source": "COLLEGE FOOTBALL",
+      "category": "COLLEGE FOOTBALL",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY3NuSnNpQ1FULUh1NThydHFJR2ZoeDhySVF1dUNudnpQR0xQdFFqemhsdTdDMFB6ZjdBcklibC1HZnBheS1kMXJvM1ZzdFJXclhZTl9OeEc1UmdPWVZoa3hST1Z4WFdkMUlfRE1iLWxOVEpJdnlkVXQ5TVlBYmpfaDZjVWtoOFJnczExNEhnVWdKUQ?oc=5",
+      "published": "2026-11-30T17:00:03+00:00",
+      "via": "aggregated",
+      "score": 91.1,
+      "breaking": false
+    },
+    {
+      "headline": "Mark Pope buyout, contract details: How much it would cost Kentucky to fire coach after loss to Wichita State",
+      "source": "CBS SPORTS",
+      "category": "NCAA NEWS",
+      "url": "https://www.cbssports.com/college-basketball/news/mark-pope-buyout-contract-kentucky-coach/",
+      "published": "2026-11-28T19:23:27+00:00",
+      "via": "direct",
+      "score": 87.9,
       "breaking": false
     },
     {
@@ -402,7 +421,27 @@
       "url": "https://www.cbssports.com/college-basketball/news/mark-pope-overtime-coaching-blunders-kentucky-wichita-state/",
       "published": "2026-11-28T06:10:43+00:00",
       "via": "direct",
-      "score": 83.9,
+      "score": 83.5,
+      "breaking": false
+    },
+    {
+      "headline": "College basketball rankings: Creighton enters Top 25 And 1, sets up Players Era title matchup with Louisville",
+      "source": "CBS SPORTS",
+      "category": "NCAA NEWS",
+      "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-creighton-enters-top-25-and-1/",
+      "published": "2026-11-28T17:14:12+00:00",
+      "via": "direct",
+      "score": 85.2,
+      "breaking": false
+    },
+    {
+      "headline": "Daniel Jones Joins Falcons, Latest NFL Rumors on Contract After Tua Tagovailoa's Release",
+      "source": "NFL",
+      "category": "NFL",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLW1Eb0lEamg4bnNqQjF3cklydm9vQUluaFNyVGx1S2NqZ1gxMkktSlFHdzVvUmRjODE0czZISVJKS0VWb2RzUG1PVmhMMkNZWUJicklwOUJMZGVqbUxDQktWSnNTNzc2VlVjc0pUaHVXRkNGbDZkRnBjVzdGTHR5ckg2c1VFUjJIak5oT0FkNmVsOVdLOGtpYVpOdVZUb2Q5aVI3dFFqSnk0SmdGVmNXVmNoNzIyWGJRRzh6d1QtT0JXcVdKSmU0?oc=5",
+      "published": "2026-11-30T18:37:45+00:00",
+      "via": "aggregated",
+      "score": 91.7,
       "breaking": false
     },
     {
@@ -412,7 +451,7 @@
       "url": "https://www.cbssports.com/college-basketball/news/bracketology-2027-ncaa-tournament-kentucky-drops-out-projected-76-team/",
       "published": "2026-11-28T01:04:20+00:00",
       "via": "direct",
-      "score": 70.2,
+      "score": 69.8,
       "breaking": false
     }
   ]
