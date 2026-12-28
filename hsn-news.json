@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:56:03.524023+00:00",
+  "updated": "2026-12-28T05:34:32.826791+00:00",
   "sources": [
     "AP TOP 25 TEAMS",
     "CBS SPORTS",
@@ -7,8 +7,8 @@
     "ESPN",
     "FOX SPORTS",
     "IOWA",
-    "IOWA STORYLINES",
     "KENTUCKY",
+    "KENTUCKY STORYLINES",
     "MEN BASKETBALL STORYLINES",
     "NCAA.COM",
     "NFL",
@@ -44,13 +44,23 @@
   ],
   "articles": [
     {
-      "headline": "Texas Leads Final 2026 SEC Men’s Basketball Power Rankings Ahead of Conference Play",
-      "source": "KENTUCKY",
-      "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFXaVZjalE1QzVIUFhacUd3bVBEVVBSYkFLcTRQcm1KMkJFcldRbWVST3JnTlF1eTdFQkFNWG5GVS16OWg5VE9YYUV3N3g5VVBxVExUdFotTW1Qbmg4Wkl4ODBqMU9fak1jaU1CSmpuSjEza1VjZE9MMGl6b2VRRFlXQTUyQWZtUDFDWXR5clJCV0pRbEVhZi1UZHpDWG9Uc1FNN2xfdE5Db05XODQ1MXZ0bm9QdHRFb05sQ21B?oc=5",
-      "published": "2026-12-27T11:11:50+00:00",
+      "headline": "Projected AP Top 25 college basketball rankings after Duke blows out Texas Tech",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3l3S3hFWHhKVG9QNm9tLWVPRzJhNklfa2dlSDRqMm5KWGZVdlJRVk81bFFlX2lNcG9GMzdCOHc2c3VFQWEzM2FmQk5JZEhERmxOeGp6Nl83Rm5nUGxfZk9WYjNWUnlsZG5HLTV6NC1nVVQ3NDVqNWkybUVjeW1OOFVwSUl2RExJTl8xU0dQUW0wMWhFN21EdnFUMF9aaWYtb01FdWlla3otd2RsbUxKd3ZLYkNaZXp3ZUFZY0dWSU1LakpVaWhZMGhlQnV4SFVnc3dz?oc=5",
+      "published": "2026-12-27T16:36:15+00:00",
       "via": "aggregated",
-      "score": 103.8,
+      "score": 95.7,
+      "breaking": false
+    },
+    {
+      "headline": "Bud Dupree Signs Bengals Contract Ahead of NFL Playoffs After Release from Chargers",
+      "source": "NFL",
+      "category": "NFL",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0luNzJ3VEN1TUxUTnVicVlMZ0xnclpGMDhKdlpVRjBGX2RXaGtTLWhaY0l5VEpyaGQ0OVFSV05TYWZxeTE3NERORmc1T0lSRTlsclBvMHd4d3JkNEhZdm0yV0RpMDM2Z2stVFQzZTYzY2FJUkJWUGM1ZDlNbXdLZ0dRNm83QkYyYlYybHJ4UHkzWWNwT2FkVmozY1RLV1hRSDFrZ3NQMTVILV9WSDhyY3psYm1OUzc1WE5PUg?oc=5",
+      "published": "2026-12-27T20:05:01+00:00",
+      "via": "aggregated",
+      "score": 88.8,
       "breaking": false
     },
     {
@@ -60,57 +70,7 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDFweVdhbWdjdkR6TkhnenBZVExKODZHX2Rfbl9ZNjhXalc2dzI2ZGtyLUZfU0w1a0pQTVlwSzVLUjU5WEROYmRhd3RHd0xZQWNxUXdOUTJTTnRld3gyLTFUUENPZU1UdEJQc2xST2pCaWRLWXd3YS1LM1NhMWd6VFRtb1JGY3dwaVR3ZVJzdllNd3FVbVNMTkRhWlM2UDF0THJ2THdRdnVScGdCbGRXNUpEQmo?oc=5",
       "published": "2026-12-27T16:12:17+00:00",
       "via": "aggregated",
-      "score": 105.4,
-      "breaking": false
-    },
-    {
-      "headline": "2026 College Football Bowl News Updates: Opt-Outs, Transfer Portal Moves, Coaching Changes, Injury Tracker",
-      "source": "COLLEGE FOOTBALL",
-      "category": "COLLEGE FOOTBALL",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNemJYbElMaTJtNDl0UzdCQUdnel9BdEpUVWl3cV9BYXRxSzkxa042YjRuanNiWWZjMTlfYjVjMDBLTWJmWjdDZE93MU0ySWxYZ1BtcTlKc2JualowUllDNmhpU19sem16eHROaUtjcjlTUzZmYWNKcl9TYUFHZWNBNVAzMzM2aTZCcEhNbnBmN19CdVphcURjaWpudkliV25wVEZjZTV1dU9MMS0tN056OUFqY0lrTl9ROVF3emlHclhBTl9uX0xZLXh2NGpXM28?oc=5",
-      "published": "2026-12-27T20:54:06+00:00",
-      "via": "aggregated",
-      "score": 91.0,
-      "breaking": false
-    },
-    {
-      "headline": "College Basketball Hot Seat: 15 Coaches Facing Major Pressure in 2026-27",
-      "source": "AP TOP 25 TEAMS",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXZjemJBaTUwUjM1NXFJckxCS0ZabkdjTldHajBnSjFUVHMtbUdOOVJRVHdBTGNjX0lLVEl5cTNPeWRvZ3pZQU1lamdoZjFzMGlqRXZWRk40ckJiakd3enRyejVuRGU4T0RJdDVoZ0JneC1LUVpkWi1YbDcwUXQtNFFRa1oxZDkwVU9UX2FYWXRzYWVGZlg3R2ItVQ?oc=5",
-      "published": "2026-12-25T08:00:00+00:00",
-      "via": "aggregated",
-      "score": 90.7,
-      "breaking": false
-    },
-    {
-      "headline": "Kentucky becomes the first program with 1,000 weeks ranked in the AP Top 25 men's basketball poll",
-      "source": "KENTUCKY",
-      "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSTE0R0x1em0yX0x5SDZPb2l0NlFKSXgtbHRkUDZfQmdyaWJjZzlBZXBNOE52QmFpbFBpRF9Kc2lKNjByS3dKVF90QnlGVTI0ZGlvYzRVNnlxSkw2ZEhzT1ZQeXhHQVpwQzhKMGV0dVd6Z1J0aTdzNEtud202MmxCdnNxN2NvM3pjRVNzaDdHZmY0NklnOFE0eGt0Rk5SS2ZRYmVYaHJuSElLaDF6d3Njc2psZkhBR1VpVFdKY0Zid2xLQlFNNWRmT0FhUTI1c0ZHSUFPN2cyYlgxZHRqeGpGRHVLeHJGRC1pbTdPMmpFelRMZ0tzZ2swbE05dGY5U0VhQjU4amZEUUk?oc=5",
-      "published": "2026-12-25T07:49:22+00:00",
-      "via": "aggregated",
-      "score": 86.6,
-      "breaking": false
-    },
-    {
-      "headline": "Projected AP Top 25 college basketball rankings after Duke blows out Texas Tech",
-      "source": "TOP 25",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3l3S3hFWHhKVG9QNm9tLWVPRzJhNklfa2dlSDRqMm5KWGZVdlJRVk81bFFlX2lNcG9GMzdCOHc2c3VFQWEzM2FmQk5JZEhERmxOeGp6Nl83Rm5nUGxfZk9WYjNWUnlsZG5HLTV6NC1nVVQ3NDVqNWkybUVjeW1OOFVwSUl2RExJTl8xU0dQUW0wMWhFN21EdnFUMF9aaWYtb01FdWlla3otd2RsbUxKd3ZLYkNaZXp3ZUFZY0dWSU1LakpVaWhZMGhlQnV4SFVnc3dz?oc=5",
-      "published": "2026-12-27T16:36:15+00:00",
-      "via": "aggregated",
-      "score": 97.6,
-      "breaking": false
-    },
-    {
-      "headline": "Michigan State's Fears named Week 2 AP men's basketball player of the week",
-      "source": "IOWA",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNjhISGRydUxkOGRrcjY1cXdSa2pqeFBvRm45QzVJM2FZQ0ZTUjZKdjVoZHJnY09VR0lpMXRUZzY2Yi1ZMTUzemRlalNPN2xtXzRjNnk3ZmllRmVpZF9oZXRJbHRBSVFnOWVISzBIaDE4RHZsNjVGb2tjQzdERmdVTFJDMjlBSkJPOXZqVGkzVGdTUWg3alN1S1lyemVDVFRPeVVXYThnajRnakhQMXdjQzhDTHdTVDVrSDAxV0tDRFBoYWRINmx1NUVDX0F1dkhUbXN3U285dzVBVnRia0w5RjZTNHFObXZhTkFXN3BHdEV3dHVWakE?oc=5",
-      "published": "2026-12-25T07:30:09+00:00",
-      "via": "aggregated",
-      "score": 86.5,
+      "score": 103.5,
       "breaking": false
     },
     {
@@ -120,47 +80,37 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb1pycmVMZHNyVVFqeVo4RWZSNXliNFhvYkp3em9DcnVMM24zVFllNExhTjV4YnNfejhteEpuMUMwczBmNHFqSGdkNmZMUm1KN095SS1MUUxhdlpnQ2FsWlo2QU5SWG1yMU5Rb2xtdXJvNE5fSXRTRGRIM0I4LW1ES21fTjlvME9YeE03MUN5Zjl2aVJKblk1c0RRcUhnQQ?oc=5",
       "published": "2026-12-26T21:24:19+00:00",
       "via": "aggregated",
-      "score": 91.2,
+      "score": 89.3,
       "breaking": false
     },
     {
-      "headline": "Cade Cunningham and Oklahoma State Banned from NCAA Tournament",
-      "source": "KENTUCKY",
-      "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTBXc2hvSDMzRVktdEtsbk1NQjIxTlplc1BmdEsyWFFJRWZzVlB6amliRkVjMXg5MjV4NC1vOVNtSi1xUWY4TVZTYk5ZSVRjckJqOEhfWFg4QU5TanRQMmlxUWNnMmt6NnVTREFGYnF1TTVtY3lEYlZQRXdkeUlmLVpBUFRjMDZuckprSnhB?oc=5",
-      "published": "2026-12-26T19:22:55+00:00",
-      "via": "aggregated",
-      "score": 98.5,
-      "breaking": false
-    },
-    {
-      "headline": "Tennessee football rumors: Faizon Brandon’s injury could necessitate ‘major swings’ on transfer QBs",
-      "source": "COLLEGE FOOTBALL",
-      "category": "COLLEGE FOOTBALL",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHdwbGlRZTh1UE44UW55NmZnQkhQT3RGMFdrYnlhRzU4TWZ3cnhEYVpRcVNkMENpdnF1YmQ2SVhWSzhCLVAzSllhWGFSdW5BaFRpVDd2RDdsTjNNZVJmU1FuTUNrcVBxYzNzWkJEeXhvMnN5cTdKNGNYTThMNnJvWXM5ZlUwVzlQSFNRREdPOHVqaEs4Ry04OHBYU2JmaThtQ2JFdUZxVnlPZw?oc=5",
-      "published": "2026-12-27T17:51:08+00:00",
-      "via": "aggregated",
-      "score": 90.0,
-      "breaking": false
-    },
-    {
-      "headline": "Why Multiple Rankings See Auburn Missing NCAA Tournament for Second Year in a Row",
-      "source": "KENTUCKY",
-      "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1ZnWXRHUUk2RzM4Z0YxWDRONEItVW16Z2dOTUNyQ0prSTNTWVNiWjJvalJUUk1WMzM2VWdoZnFBenFhVlJva3pQd1U3OU1aOHJLNk5DN0w5R0owbWVZTVFLaXZHSVlkOHVPejc4eURYU1JqYWRhZmhJQldlcVZNQmp5SnNLNlR1MG5Kd3gyOG9KeWV6N0J2aGhHcWQ5eXpsWU5IZWVaZ21QNXgtNFdHcTZsT3hlaWx2QlJVY0JJZHQtamUw?oc=5",
-      "published": "2026-12-26T19:54:29+00:00",
-      "via": "aggregated",
-      "score": 98.7,
-      "breaking": false
-    },
-    {
-      "headline": "Big East College Basketball News, Videos, Scores, Teams, Standings, Stats",
+      "headline": "SEC College Basketball News, Videos, Scores, Teams, Standings, Stats",
       "source": "FOX SPORTS",
       "category": "NCAA NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CRlJWd0J4Y1dUM2VfcGcwNk5kVlJTZEFnV3hQZ1hUeGtUQjFvZUVwdmpnOTk2eVEzYWk1VHRnMjMzSlBWR2VoTy1Sb3BEZEphUmItRDhKQjhreG1XR3dyMHMxMA?oc=5",
-      "published": "2026-12-25T21:15:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kN3ppSlR6QkthVUMxYjlJTGp4VWVOWlFlVVg3WmZSdnV2SHBNdFlQcUI4cG1lSkc5UEVUektXeWRKLThJdm9aZ1Y1eWt4Q2lkU0lsaHlfSUtaWUpuSG5yWnpCeHJsQzBQ?oc=5",
+      "published": "2026-12-27T10:49:27+00:00",
       "via": "aggregated",
-      "score": 75.1,
+      "score": 85.7,
+      "breaking": false
+    },
+    {
+      "headline": "College Basketball Hot Seat: 15 Coaches Facing Major Pressure in 2026-27",
+      "source": "AP TOP 25 TEAMS",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXZjemJBaTUwUjM1NXFJckxCS0ZabkdjTldHajBnSjFUVHMtbUdOOVJRVHdBTGNjX0lLVEl5cTNPeWRvZ3pZQU1lamdoZjFzMGlqRXZWRk40ckJiakd3enRyejVuRGU4T0RJdDVoZ0JneC1LUVpkWi1YbDcwUXQtNFFRa1oxZDkwVU9UX2FYWXRzYWVGZlg3R2ItVQ?oc=5",
+      "published": "2026-12-25T08:00:00+00:00",
+      "via": "aggregated",
+      "score": 88.8,
+      "breaking": false
+    },
+    {
+      "headline": "Kentucky becomes the first program with 1,000 weeks ranked in the AP Top 25 men's basketball poll",
+      "source": "KENTUCKY",
+      "category": "KENTUCKY",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSTE0R0x1em0yX0x5SDZPb2l0NlFKSXgtbHRkUDZfQmdyaWJjZzlBZXBNOE52QmFpbFBpRF9Kc2lKNjByS3dKVF90QnlGVTI0ZGlvYzRVNnlxSkw2ZEhzT1ZQeXhHQVpwQzhKMGV0dVd6Z1J0aTdzNEtud202MmxCdnNxN2NvM3pjRVNzaDdHZmY0NklnOFE0eGt0Rk5SS2ZRYmVYaHJuSElLaDF6d3Njc2psZkhBR1VpVFdKY0Zid2xLQlFNNWRmT0FhUTI1c0ZHSUFPN2cyYlgxZHRqeGpGRHVLeHJGRC1pbTdPMmpFelRMZ0tzZ2swbE05dGY5U0VhQjU4amZEUUk?oc=5",
+      "published": "2026-12-25T07:49:22+00:00",
+      "via": "aggregated",
+      "score": 84.7,
       "breaking": false
     },
     {
@@ -170,7 +120,77 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MaFhKX2V4MXhmWXoxUVlBV0steW5YU3RubWQ5djhQcEFlckYtRnNGZ2VEMzFObHdOczZwMHVXbUZEdXNxRUpEbmswbmlTWW9SRUZlaHQ4dXdfVTQ?oc=5",
       "published": "2026-12-25T14:28:00+00:00",
       "via": "aggregated",
-      "score": 80.8,
+      "score": 79.0,
+      "breaking": false
+    },
+    {
+      "headline": "Cade Cunningham and Oklahoma State Banned from NCAA Tournament",
+      "source": "KENTUCKY",
+      "category": "KENTUCKY",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTBXc2hvSDMzRVktdEtsbk1NQjIxTlplc1BmdEsyWFFJRWZzVlB6amliRkVjMXg5MjV4NC1vOVNtSi1xUWY4TVZTYk5ZSVRjckJqOEhfWFg4QU5TanRQMmlxUWNnMmt6NnVTREFGYnF1TTVtY3lEYlZQRXdkeUlmLVpBUFRjMDZuckprSnhB?oc=5",
+      "published": "2026-12-26T19:22:55+00:00",
+      "via": "aggregated",
+      "score": 96.6,
+      "breaking": false
+    },
+    {
+      "headline": "Michigan State's Fears named Week 2 AP men's basketball player of the week",
+      "source": "IOWA",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNjhISGRydUxkOGRrcjY1cXdSa2pqeFBvRm45QzVJM2FZQ0ZTUjZKdjVoZHJnY09VR0lpMXRUZzY2Yi1ZMTUzemRlalNPN2xtXzRjNnk3ZmllRmVpZF9oZXRJbHRBSVFnOWVISzBIaDE4RHZsNjVGb2tjQzdERmdVTFJDMjlBSkJPOXZqVGkzVGdTUWg3alN1S1lyemVDVFRPeVVXYThnajRnakhQMXdjQzhDTHdTVDVrSDAxV0tDRFBoYWRINmx1NUVDX0F1dkhUbXN3U285dzVBVnRia0w5RjZTNHFObXZhTkFXN3BHdEV3dHVWakE?oc=5",
+      "published": "2026-12-25T07:30:09+00:00",
+      "via": "aggregated",
+      "score": 84.6,
+      "breaking": false
+    },
+    {
+      "headline": "NASCAR Driver Riley Herbst Shares Major Injury Update Ahead of 2027 Season",
+      "source": "RACING",
+      "category": "RACING",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaU9CdFoyR2xfQ2Q4b21KN1dqeFNkQnZkYkEzNjFLS3Zrb1BQaGN3azhyTi1jcEZhcVVfOEpXU3YzaTdvNkhTSHJtbUh2eG5tSjRIc3ZRazVIT3FGYnU4VGI4LU9BWDU3V2RfVW92djVQOTl2UUgwSk1vREFKNXEzVjA3SWlKaFNiSGNiWTllRnI1dFU?oc=5",
+      "published": "2026-12-28T00:45:00+00:00",
+      "via": "aggregated",
+      "score": 90.4,
+      "breaking": false
+    },
+    {
+      "headline": "Why Multiple Rankings See Auburn Missing NCAA Tournament for Second Year in a Row",
+      "source": "KENTUCKY",
+      "category": "KENTUCKY",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1ZnWXRHUUk2RzM4Z0YxWDRONEItVW16Z2dOTUNyQ0prSTNTWVNiWjJvalJUUk1WMzM2VWdoZnFBenFhVlJva3pQd1U3OU1aOHJLNk5DN0w5R0owbWVZTVFLaXZHSVlkOHVPejc4eURYU1JqYWRhZmhJQldlcVZNQmp5SnNLNlR1MG5Kd3gyOG9KeWV6N0J2aGhHcWQ5eXpsWU5IZWVaZ21QNXgtNFdHcTZsT3hlaWx2QlJVY0JJZHQtamUw?oc=5",
+      "published": "2026-12-26T19:54:29+00:00",
+      "via": "aggregated",
+      "score": 96.8,
+      "breaking": false
+    },
+    {
+      "headline": "66 is the new 71: Kentucky basketball wins with this target score stat",
+      "source": "KENTUCKY STORYLINES",
+      "category": "KENTUCKY",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUJCOExTTjhqSDJPRXVXdUdKbnBmeG5leWlmX1pvSWcySWtNc2hDeWZfWmFDRWVMV1RESnJXTmZIMDhSMWpJd013cVI3c1JJUmdEWnVNZlkzWWRiVW5nUDhmaDVVNU5TdlNDdmM0eTV4VlIwOGkyZDZQdklSUmhGUU1QOWxfWU90cFJRUWFEZlFWZ01pZXFCOXppV19GTERSNTVVdU9XYzlIc2dDdXVIdWNhdVM?oc=5",
+      "published": "2026-12-27T00:04:03+00:00",
+      "via": "aggregated",
+      "score": 98.2,
+      "breaking": false
+    },
+    {
+      "headline": "Texas Leads Final 2026 SEC Men’s Basketball Power Rankings Ahead of Conference Play",
+      "source": "KENTUCKY",
+      "category": "KENTUCKY",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFXaVZjalE1QzVIUFhacUd3bVBEVVBSYkFLcTRQcm1KMkJFcldRbWVST3JnTlF1eTdFQkFNWG5GVS16OWg5VE9YYUV3N3g5VVBxVExUdFotTW1Qbmg4Wkl4ODBqMU9fak1jaU1CSmpuSjEza1VjZE9MMGl6b2VRRFlXQTUyQWZtUDFDWXR5clJCV0pRbEVhZi1UZHpDWG9Uc1FNN2xfdE5Db05XODQ1MXZ0bm9QdHRFb05sQ21B?oc=5",
+      "published": "2026-12-27T11:11:50+00:00",
+      "via": "aggregated",
+      "score": 101.9,
+      "breaking": false
+    },
+    {
+      "headline": "Josh Allen Wants Joe Brady to be NFL Coach of the Year",
+      "source": "NFL",
+      "category": "NFL",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTVHQ1RweTlCd0VMVVFTS1hEcmJEVTl4R3VHUzUxSEU4Zk1Kb3I0UXROenJXY2FaREQ0bGM1QjB4TmNva1Nxd0NWeFR6WU5ScDBzRjJFMGNPLVBIVWw1VktDSjgxRUdvb0xHYzBPRWhuMm9ieGs2NXVULWNkU3dJRHlsdy1xUQ?oc=5",
+      "published": "2026-12-27T18:53:18+00:00",
+      "via": "aggregated",
+      "score": 88.4,
       "breaking": false
     }
   ]
