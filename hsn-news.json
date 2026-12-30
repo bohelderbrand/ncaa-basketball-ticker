@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:09:39.850942+00:00",
+  "updated": "2026-12-30T22:58:07.999741+00:00",
   "sources": [
     "CBS SPORTS",
     "COLLEGE FOOTBALL",
@@ -19,83 +19,23 @@
   "ap_top25_teams": [],
   "articles": [
     {
-      "headline": "Midseason transfer portal check-in: Top 10 revisited — the hits, big-money misses and best classes",
-      "source": "CBS SPORTS",
-      "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/midseason-transfer-portal-check-in-top-10-rankings-best-classes-flory-bidunga-milan-momcilovic/",
-      "published": "2026-12-29T17:51:51+00:00",
-      "via": "direct",
-      "score": 94.9,
-      "breaking": false
-    },
-    {
-      "headline": "The Arkansas Football Coach Following 15 Transfer Defensive Linemen Gets Easier Hunt Thanks To Rhodes",
-      "source": "COLLEGE FOOTBALL",
-      "category": "COLLEGE FOOTBALL",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQzV5TFA2d3VYbUU1Xzl3dnlZY2xOQTFOcXFBN0pRUFhHWnVOaXl5WlI4UzN6LWN3aWNJRTBxRzllOENneUhFU0lEZk0wZl9yTmU3LTJpcHphMlRFbG9NT19uZXoxMGNtN1NxRnFiMEhRbmY0MTk0VHRxenRSUkw4QVRiazNQOHRBVXpqN2tSOHdlMnZPT0lBU1hIWmhkTm9kTVQ1R2t3?oc=5",
-      "published": "2026-12-30T20:43:27+00:00",
+      "headline": "Dale Earnhardt, Richard Petty and Jimmie Johnson Fuel NASCAR Greatest Driver Debate",
+      "source": "RACING",
+      "category": "RACING",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TVVFqVTRfOGliX2ZXcjBTUlZiWEhRY1c3bHRaaGkySTJlRmhLTTVMV0xoM0xaTWhTYzhoa0g4WE5va3UyX3g1NzFQdTFzNFlYbVdwMA?oc=5",
+      "published": "2026-12-30T18:02:23+00:00",
       "via": "aggregated",
-      "score": 91.9,
-      "breaking": false
-    },
-    {
-      "headline": "Get To Know New Hampshire Before Matchup With Iowa State Basketball",
-      "source": "IOWA",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3Zpai01Rk5hRHZJWW5wNGd4aUkxd2dfQjdfbmg2b2gySzlia3pWWjcxb0dDRV94b2tNSUY5MGJ3WDh0dm5fS3d4NHpDLXhTblpQcDhJMS1tSVNRYjY5OGxyZ2dlNC1ZaUVXRTg4czUzci1LaGlrNFI0R1NHWFhYdWl0YmUxY1pqQkE3ZUhTOXJEQnp1QUxQLVNzZlFTckdkbXR2UERUZ0dyRzNuRjkySTUzQzhUVXc?oc=5",
-      "published": "2026-12-28T14:01:27+00:00",
-      "via": "aggregated",
-      "score": 99.6,
-      "breaking": false
-    },
-    {
-      "headline": "College basketball rankings predictions: Duke jumps back into top 5",
-      "source": "TOP 25",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkZhR2dZNlQySldBekRJMEtrNmVaUVFvTWNRTzIxdG9lX2liOE9HcGQ4dTFuaG96d0VSRWhmTkZzaXRIN0l5VTdHMWRfaE94R3dRYTNhWGxRT2NqeEdwOWNGYkxaakxxUzFXYVFsc2oyNno0Y0hvM0tRMXN3WmdsUmF2WTZmYnRLc0ZCbHEyOTVaMDU2d1M3c1FVX0tNQVRocDFmVDBPbTYxTmNaM0lVMWZRcjJwNDZx?oc=5",
-      "published": "2026-12-28T10:08:03+00:00",
-      "via": "aggregated",
-      "score": 80.3,
-      "breaking": false
-    },
-    {
-      "headline": "Illinois basketball’s best win of 2026 wasn’t against Duke or Iowa",
-      "source": "IOWA",
-      "category": "IOWA",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHBMMnFtV25JNEVvOVpsM3YxdFV5UkpER1JKVWJXNkFuazVhaDFRQjBUNUs2Q0xkVjEwQTNPc3dSVXFmbnVFQ1JyZGVXX0RNSVJjNDl1akQ1LVpSY1Jhay1laDVwMmJLWGROeWlhRFFXYy12UXZpeGRMc2xlVHZFRm5xWTRLd3FiOTRBUFl5U0NUa0FWSDJxcjhaZzdKSkROcERZ?oc=5",
-      "published": "2026-12-30T18:03:55+00:00",
-      "via": "aggregated",
-      "score": 107.0,
+      "score": 90.4,
       "breaking": false
     },
     {
       "headline": "Men's college basketball rankings after Week 8: Updated Coaches Poll, AP Top 25",
       "source": "TOP 25",
       "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkFJVXd4cTVWREFrbWhvU0dITG1uZHp4N1FOTFAzdF9oMkRIMmtHMFNsLXFQRkgxckdKc1lfV3F3dUZaTVpzVHgwOXpZclQtNlJNMkRQRHNmM0RWWWJRSUlRN0h3X1h2UkR2Qm90Mmd1RlBIZm5aa0JNNHpKcUVzdndUZmdtRFluSzJB?oc=5",
-      "published": "2026-12-28T18:44:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV3NlM094QnllVFFhQ3pRSlpFemU0dUpZSlIzZVd4TW11VktPTXg5dXk5eWpmaDNlbG8yclRlY2Y1Q0hPOWpmUm1fekNvNHFOaWV1RGNra00yYmRGMjBMZnZ3QkpOTk9DaGtycEZIenhGSWJRR3dCTGNWRGlnenp2el9BVnVYWk92QWZjY3g5cnRPZ1lPMEV4QTJ3aWc0Ui1hMlRENDByTlE0eHpkTzJ2Zy1KVHlwa3JfT0d0aVJ4MUFmTWd1U3hlQQ?oc=5",
+      "published": "2026-12-28T17:56:00+00:00",
       "via": "aggregated",
-      "score": 95.2,
-      "breaking": false
-    },
-    {
-      "headline": "Kentucky Basketball Holds On For Seventh Straight Victory",
-      "source": "KENTUCKY STORYLINES",
-      "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTFfYWdodE5NazRHMnFCdXdYZWw5Wi10WlVSVmFhc0ViR3MwbFZzQnFTZThhM1YtdmZfU21HeUxfdE9FSWdOQWFUT1h1R050SGdRclVWd2VRWjYxR1BsNGNYSVE0ckxtbmY0QkVYdWVFckYxUE5SM2FHcHBKNUFEd3RRbmdiR3lwZkhDWGk2cjA0ZElScHpfZjdyaUpPeG5Yc2xLVWFZNVFGR3o5OVhwaGFQb3RCUQ?oc=5",
-      "published": "2026-12-29T02:53:00+00:00",
-      "via": "aggregated",
-      "score": 93.9,
-      "breaking": false
-    },
-    {
-      "headline": "Where LSU basketball ranks in latest USA TODAY Coaches Poll ahead of SEC play",
-      "source": "TOP 25",
-      "category": "TOP 25",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRzIzQm1MR2xBMXdlamJuZkxremdrQmFoNWxuV2duNy1nUXJ6T2hCOEFYU2VKOU1WcWd0LVVJVXRZNUVybS1qcHdwN3ZWSjFwMmhaWXdzTkpBVzdqLWpGWFZkMVU0UGxuMnZNcjdZZTQyRXRDcXdRT29TWG83aTRmT3NDclBpRGhDZy13VFRQenB5cE9nUFNUWmI4RXA1VW9ZLWszYjNwQ3QwZw?oc=5",
-      "published": "2026-12-29T12:05:16+00:00",
-      "via": "aggregated",
-      "score": 101.0,
+      "score": 94.3,
       "breaking": false
     },
     {
@@ -105,17 +45,47 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZHB2dW5KSG5seGpGRDB6dTVydmVGUmVEcE4tZDl2ZTh5aDhiNU9jRWpjWEdZd0dWN0F6dW1KT2VwclVvOXp0TlptRU1wTFNZRHNESnpEaUFwMFNIV3JJWHpUYURHeHJNNHFiYWtGZURRWWplZUpOQXY1SU5TdWI3RHlsRVdoX05OMGZCeFY1VGJtMm9wYk4wSUpBVWNOTUI3aVBkRjdFcmtObng5cjJHRUY2Z0hHY0lBVlM0?oc=5",
       "published": "2026-12-29T02:36:41+00:00",
       "via": "aggregated",
-      "score": 93.8,
+      "score": 93.2,
       "breaking": false
     },
     {
-      "headline": "Houston, Duke and Illinois lead ranking of college basketball's strongest nonconference resumes",
-      "source": "CBS SPORTS",
+      "headline": "Kentucky Basketball Holds On For Seventh Straight Victory",
+      "source": "KENTUCKY STORYLINES",
+      "category": "KENTUCKY",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTFfYWdodE5NazRHMnFCdXdYZWw5Wi10WlVSVmFhc0ViR3MwbFZzQnFTZThhM1YtdmZfU21HeUxfdE9FSWdOQWFUT1h1R050SGdRclVWd2VRWjYxR1BsNGNYSVE0ckxtbmY0QkVYdWVFckYxUE5SM2FHcHBKNUFEd3RRbmdiR3lwZkhDWGk2cjA0ZElScHpfZjdyaUpPeG5Yc2xLVWFZNVFGR3o5OVhwaGFQb3RCUQ?oc=5",
+      "published": "2026-12-29T02:53:00+00:00",
+      "via": "aggregated",
+      "score": 93.3,
+      "breaking": false
+    },
+    {
+      "headline": "Which Big 12 teams could make the NCAA tournament?",
+      "source": "ESPN",
       "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/nonconference-resumes-houston-duke-illinois-2026-2027/",
-      "published": "2026-12-30T13:15:33+00:00",
-      "via": "direct",
-      "score": 89.4,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWxXX21Na280UzVWVlR2c1NxWXByWXR2MGxaSmZmdmxpQW15TTV3NU5fNnpuWllKRFNxS2paeGpHbWs1dGV3SWNQT2JuUEh1ZFZGczJ6MGpKeFhzR3EwempuQzdHUDdpRGlUMjBBRHhfdTJLSnNXYzBTQk5Za2VlT3d3QXhqMng4Ym95V2RpNVVZUVFfYWJLLW5NTHVzUHc4TnZkbWNveVlYRExVMmtDYVpsaw?oc=5",
+      "published": "2026-12-30T12:55:50+00:00",
+      "via": "aggregated",
+      "score": 88.7,
+      "breaking": false
+    },
+    {
+      "headline": "Where LSU basketball ranks in latest USA TODAY Coaches Poll ahead of SEC play",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRzIzQm1MR2xBMXdlamJuZkxremdrQmFoNWxuV2duNy1nUXJ6T2hCOEFYU2VKOU1WcWd0LVVJVXRZNUVybS1qcHdwN3ZWSjFwMmhaWXdzTkpBVzdqLWpGWFZkMVU0UGxuMnZNcjdZZTQyRXRDcXdRT29TWG83aTRmT3NDclBpRGhDZy13VFRQenB5cE9nUFNUWmI4RXA1VW9ZLWszYjNwQ3QwZw?oc=5",
+      "published": "2026-12-29T12:05:16+00:00",
+      "via": "aggregated",
+      "score": 100.4,
+      "breaking": false
+    },
+    {
+      "headline": "Illinois basketball’s best win of 2026 wasn’t against Duke or Iowa",
+      "source": "IOWA",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHBMMnFtV25JNEVvOVpsM3YxdFV5UkpER1JKVWJXNkFuazVhaDFRQjBUNUs2Q0xkVjEwQTNPc3dSVXFmbnVFQ1JyZGVXX0RNSVJjNDl1akQ1LVpSY1Jhay1laDVwMmJLWGROeWlhRFFXYy12UXZpeGRMc2xlVHZFRm5xWTRLd3FiOTRBUFl5U0NUa0FWSDJxcjhaZzdKSkROcERZ?oc=5",
+      "published": "2026-12-30T18:03:55+00:00",
+      "via": "aggregated",
+      "score": 106.4,
       "breaking": false
     },
     {
@@ -125,47 +95,7 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQm02eEFSMHNka1oxT3VHWlN5eGt2Uy1PVFBMMXZOUWlkbmxXNklsMmNVMGp3VW9wNHlUZF96NmFScmR0U2h0cmEwRGR5Q0lZTmk2VTZyY1RkeUg4elNhYXZERWFQZUVnbU1tVG1ZMlpMUmpfM2pfVXR1ZHRrbjhFRmlTX3ptS3JDX1czWWJrZnpIQlFWQXk1YlF5WjA?oc=5",
       "published": "2026-12-28T18:24:18+00:00",
       "via": "aggregated",
-      "score": 95.1,
-      "breaking": false
-    },
-    {
-      "headline": "Kirby Smart Floated as Next Head Coach of Historic Football Franchise",
-      "source": "COLLEGE FOOTBALL",
-      "category": "COLLEGE FOOTBALL",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFlpZTRUc1NaajVWMjc0LTNUZTVfMjQwMW0zUDNDVGw2LUhXYlRrMHZ5aGNPSk5qZ050LW5URFRNbTNLSE5uN1B3ZWhzcVhsc2RpUnMyZUp6RGRQYTREOXFjc2ZGT2o4ZjU1YjBoSTN6VFA0TnNYYVlNLWZiQlN6VjlNd25sTjRvREtIQVVlWW9vQmdla1BjQnpRVC00ZkdrWDFVSWltNUFLd1VIbEZB?oc=5",
-      "published": "2026-12-30T18:06:56+00:00",
-      "via": "aggregated",
-      "score": 91.0,
-      "breaking": false
-    },
-    {
-      "headline": "Bradley Hosts Drake as College Basketball Teams Face MVC Matchup",
-      "source": "MEN BASKETBALL STORYLINES",
-      "category": "NCAA NEWS",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zalpQTHMwZUV0dGtFalEzUXotNk5KSTl5dHlud1V5MzdRdG5tWkFxbHd1SFF4X0Vrc1ZTQ1FUbTZ6cTVYU3lDWWk3SEpaY3FKYm1JQVlFQkhBVDA2a2F4bGh2Sk9aR2k0cjJ3?oc=5",
-      "published": "2026-12-30T02:13:34+00:00",
-      "via": "aggregated",
-      "score": 95.7,
-      "breaking": false
-    },
-    {
-      "headline": "Former UK basketball player who pleaded guilty to federal wire fraud charges asks court to return passport",
-      "source": "KENTUCKY STORYLINES",
-      "category": "KENTUCKY",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaWpoV05zdU5NZi1LdHhOaFN0M0FUalJ2WHRneGhHUlduTVJ0bWtObkZKQXoxUnRud2ZnNUxMdjNwN0l0clM0NW5pUFkzUDdYZXZlOWJPUVNDcFFDcng4SUljMHk4eURFODBhMjM3c2JGemd1dlBTZFR3YVZtSTR3dnNUV0EzcjFuYkJrU2NzMVJoLUJwbkNRMUZPNFhEMVh1SkdWWjlzcjZEbzJneWRpMnE4eWJ1RUhhR19SdFhFbnp0SWp5ZVJ3eEp4RE5EZ9IB4gFBVV95cUxOdDRrZWhULXRROEJOTVNrZUwzN2NJb2p3R3MxRzVpeXozaEF3bUd0eXdWUWhUbXM2OWdsbmhSbnJKaXcxVVVWYXYybE9UNDlKeTM5SW11RmU3ODdzT2VsaHVqeUZwQ1JISWpIa0stTWlnaE1EYnlfaXZ2enFDeHNZR2hpcVFXWm9nUm9DTy1Ma0laYWxpb3liaEI5T3A3SDd0SzlWZ2hyQURBUEZVT05LcGpybWI5NlJJWUwtcEpOdGFjRTlySTFhcEFPaWdpeU83R3d3QWVqb0VzdTJ3VHlUcmtB?oc=5",
-      "published": "2026-12-28T22:18:00+00:00",
-      "via": "aggregated",
-      "score": 92.4,
-      "breaking": false
-    },
-    {
-      "headline": "Which Big 12 teams could make the NCAA tournament?",
-      "source": "ESPN",
-      "category": "NCAA NEWS",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanNvV0RiMkJMVmp5MGx0TmtTSkx0akxPd1ZZVDByVnd6azN1aFVWLUJUSG50ZkI2c2ZicG1RTW1aeHBuNlc0N0MxaWRzSHpZekNDMk52NVZWZlRNVlZzYWxBa2JWVE9rRmZ6TlRvd0NoX3ZOMm5yMFJrbk81cVN2NHZ3TTFYNlhDTk5IQ2ozNTh4d1l3SjRmZF83c3hzcGtYOGEzZnFfaFY1R21XaDlR?oc=5",
-      "published": "2026-12-30T12:45:00+00:00",
-      "via": "aggregated",
-      "score": 89.2,
+      "score": 94.5,
       "breaking": false
     },
     {
@@ -175,27 +105,97 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hFVHZQRHVSV2tGY2ctdWZzNWw3dkJ3ekUxVk9nV0VzNXR2T1Vnb2RCY1R3Y3BTZHdLcUJmYkxSa2JMdmlXRU5TRThlX3h4MzNxR2diS3BTZXpGeFhEZWtMQlJhdUtOTTM2RWY0T183UVppdHBJaVFmSDMxSEhKOXpfRQ?oc=5",
       "published": "2026-12-29T06:56:00+00:00",
       "via": "aggregated",
-      "score": 95.3,
+      "score": 94.7,
       "breaking": false
     },
     {
-      "headline": "Villanova star Devin Royal suspended indefinitely after 143 mph car chase results in mutiple felony charges",
+      "headline": "NCAA Men's College Basketball News, Scores, Rankings & Stats",
+      "source": "FOX SPORTS",
+      "category": "NCAA NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ycndNZTdLd2Vnb2xMc3BYWVB0ZDNybkVLTlFqdFRFWmZVUDF0OHAzX3BiMElleE5vLW1ubVQ5a1l5blJCTUVWZDBqVkZleTJjWjBIbElBMA?oc=5",
+      "published": "2026-12-30T16:28:06+00:00",
+      "via": "aggregated",
+      "score": 89.8,
+      "breaking": false
+    },
+    {
+      "headline": "10 NFL Players Nearing Contract Incentive Benchmarks",
+      "source": "NFL",
+      "category": "NFL",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnFsOGpqQVRhSUE5QnhJZTRUaGo2aUZ3RmhkN01qUF9VTU55eFZOVElmbjZKSjNmRjNzdGQ2NTQxQllQY2s5U01sTnUybWprM0otRE5FYzRTRnVyaHh1UnNQRTFLUEhmN2NCM3NjbldxNzhjOS1XQndTeHJJVzN0XzZnejBmWDhnZmprYlc1QdIBjwFBVV95cUxPenA0dm1oTmNCaXVvQk9rRGpvYzNWSnZnRGVKUDNaemxCMjNBVkd4clBscXl2WmI3SGh0Q1l0dzdyTldVMzFSbHlIN2xHRHRtZVZBRUIwdm9lbUdaRXB2RFZvOFRPN09oMXVYbk9TMkpoMmZEbDVaZGZoaUdmSVIzbE9ZYl80WEVpWERuaEFUNA?oc=5",
+      "published": "2026-12-30T20:28:53+00:00",
+      "via": "aggregated",
+      "score": 91.2,
+      "breaking": false
+    },
+    {
+      "headline": "Get To Know New Hampshire Before Matchup With Iowa State Basketball",
+      "source": "IOWA",
+      "category": "IOWA",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3Zpai01Rk5hRHZJWW5wNGd4aUkxd2dfQjdfbmg2b2gySzlia3pWWjcxb0dDRV94b2tNSUY5MGJ3WDh0dm5fS3d4NHpDLXhTblpQcDhJMS1tSVNRYjY5OGxyZ2dlNC1ZaUVXRTg4czUzci1LaGlrNFI0R1NHWFhYdWl0YmUxY1pqQkE3ZUhTOXJEQnp1QUxQLVNzZlFTckdkbXR2UERUZ0dyRzNuRjkySTUzQzhUVXc?oc=5",
+      "published": "2026-12-28T14:01:27+00:00",
+      "via": "aggregated",
+      "score": 99.0,
+      "breaking": false
+    },
+    {
+      "headline": "Houston, Duke and Illinois lead ranking of college basketball's strongest nonconference resumes",
       "source": "CBS SPORTS",
       "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/devin-royal-villanova-suspended-indefinitely-arrest-felony-charges-high-speed-car-chase/",
-      "published": "2026-12-29T00:19:15+00:00",
+      "url": "https://www.cbssports.com/college-basketball/news/nonconference-resumes-houston-duke-illinois-2026-2027/",
+      "published": "2026-12-30T13:15:33+00:00",
       "via": "direct",
-      "score": 89.1,
+      "score": 88.8,
       "breaking": false
     },
     {
-      "headline": "NASCAR Driver Takes on Bowl Game Festivities as Part of Big Announcement",
-      "source": "RACING",
-      "category": "RACING",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTlUaV85RXZpNXJ2RXYtTl9NR0Nna0twR1BoMkVtZE50Mk5XN240WDNlMjYtSGY1QkVPRFYtMnU4NkQxQmJleU9HTVdUcWpQZkJickxQMlN4UEl0T0N5My1ISVRlblpfanZ0bk5sRTNuWm1EbDh5NUY5T3Q5QmFRT08zV1Vual9XaVhsZlFDVUZVZ2U2NEdWeVNuZGJqZTRxdEVWalZmQnpXMm9sR3Jhd2F3ZFNubjFTWXR2dQ?oc=5",
-      "published": "2026-12-30T15:31:31+00:00",
+      "headline": "College basketball rankings predictions: Duke jumps back into top 5",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkZhR2dZNlQySldBekRJMEtrNmVaUVFvTWNRTzIxdG9lX2liOE9HcGQ4dTFuaG96d0VSRWhmTkZzaXRIN0l5VTdHMWRfaE94R3dRYTNhWGxRT2NqeEdwOWNGYkxaakxxUzFXYVFsc2oyNno0Y0hvM0tRMXN3WmdsUmF2WTZmYnRLc0ZCbHEyOTVaMDU2d1M3c1FVX0tNQVRocDFmVDBPbTYxTmNaM0lVMWZRcjJwNDZx?oc=5",
+      "published": "2026-12-28T10:08:03+00:00",
       "via": "aggregated",
-      "score": 90.1,
+      "score": 79.7,
+      "breaking": false
+    },
+    {
+      "headline": "Midseason transfer portal check-in: Top 10 revisited — the hits, big-money misses and best classes",
+      "source": "CBS SPORTS",
+      "category": "NCAA NEWS",
+      "url": "https://www.cbssports.com/college-basketball/news/midseason-transfer-portal-check-in-top-10-rankings-best-classes-flory-bidunga-milan-momcilovic/",
+      "published": "2026-12-29T17:51:51+00:00",
+      "via": "direct",
+      "score": 94.3,
+      "breaking": false
+    },
+    {
+      "headline": "Where are Kentucky, Louisville basketball ranked heading into 2027?",
+      "source": "TOP 25",
+      "category": "TOP 25",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVF9naDd1VFRPS3o3MGtTWm9qV2VOTHgxT3pEODcxNFNHRnUzdjI0d3ctY2duT3Q4YlN0MnFIaVFtemYwY09GclRLN0dCUnNJZVZxV2NBUzZHYVdRNVpHM0ZZR0lENF9NeTVWWEhhVng2Zng3cV95R19iOXRHNGhSX3ByLUxidFd4cThVNmtlVlo0Z1lIV3I2S2NCS2lWNzVlZjItSk5jOA?oc=5",
+      "published": "2026-12-28T17:34:19+00:00",
+      "via": "aggregated",
+      "score": 82.2,
+      "breaking": false
+    },
+    {
+      "headline": "Bradley Hosts Drake as College Basketball Teams Face MVC Matchup",
+      "source": "MEN BASKETBALL STORYLINES",
+      "category": "NCAA NEWS",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zalpQTHMwZUV0dGtFalEzUXotNk5KSTl5dHlud1V5MzdRdG5tWkFxbHd1SFF4X0Vrc1ZTQ1FUbTZ6cTVYU3lDWWk3SEpaY3FKYm1JQVlFQkhBVDA2a2F4bGh2Sk9aR2k0cjJ3?oc=5",
+      "published": "2026-12-30T02:13:34+00:00",
+      "via": "aggregated",
+      "score": 95.1,
+      "breaking": false
+    },
+    {
+      "headline": "4 transfer portal targets Penn State football must sign after brutal Year 1 under Matt Campbell",
+      "source": "COLLEGE FOOTBALL",
+      "category": "COLLEGE FOOTBALL",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDdwRlFHeGtxelF3VlUwTEhmQ2xGSHViR054bExzeFh5R0x2QmNmY01zdHFVRXpuc0JrM1FUdHNiT2d6YmRPcXZsYk82ZEdEZEtLVEFWUUFNbllLaWQtdzFJNGJNVVBoWjE3M3UzT1oyZTlPTE9fN3NBTUZNclZ0NkZSV1RGRW1Ia29ES0FTZENUSFNsT0tuTE9rdk1Bc1E0Y3BFbjQyN1lyR2tMU1kzVzZ5YmtNZDh5ZDkwaTFMcTk3ZTJQaDBiYXRaTnIyN3c?oc=5",
+      "published": "2026-12-30T19:37:27+00:00",
+      "via": "aggregated",
+      "score": 90.9,
       "breaking": false
     },
     {
@@ -205,27 +205,27 @@
       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-arizona-top-25-and-1-big-12/",
       "published": "2026-12-28T18:01:57+00:00",
       "via": "direct",
-      "score": 75.0,
+      "score": 74.4,
       "breaking": false
     },
     {
-      "headline": "4 transfer portal targets Penn State football must sign after brutal Year 1 under Matt Campbell",
+      "headline": "CFP QF Betting Report: Public Backs Iowa Upset; Rain Sinks Rose Bowl Total",
       "source": "COLLEGE FOOTBALL",
       "category": "COLLEGE FOOTBALL",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDdwRlFHeGtxelF3VlUwTEhmQ2xGSHViR054bExzeFh5R0x2QmNmY01zdHFVRXpuc0JrM1FUdHNiT2d6YmRPcXZsYk82ZEdEZEtLVEFWUUFNbllLaWQtdzFJNGJNVVBoWjE3M3UzT1oyZTlPTE9fN3NBTUZNclZ0NkZSV1RGRW1Ia29ES0FTZENUSFNsT0tuTE9rdk1Bc1E0Y3BFbjQyN1lyR2tMU1kzVzZ5YmtNZDh5ZDkwaTFMcTk3ZTJQaDBiYXRaTnIyN3c?oc=5",
-      "published": "2026-12-30T18:50:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQzRqZnVRaVZteVFsN0Y3V0w4blp5Q08wT0t5NmFSekVuZmYwUDllSDlDSUdQR1RqRmwxNUQyUWpjenl3bUJSM2lxTzZXRndrajVhNmtuTHpCVXpmYlVld2d5VXFseWw3MGR1bkdsbkFRNW9HVkxCMkFOTzdqaGdIYkNvUVlzTnB0R01tM2dncXRlVXA4M1hCSC1wRHAxQjFoUDZJNE9qZjBjeVJRcHYyMlMxc0xpaVZtb0I2Tl9qcnlCYjJpU002b21zbVE1d9IBzgFBVV95cUxQZTlSY0dNNDdFcHR2M3FtX3hJdkYyeF9vQ2h2LTV2UXdOcWxuTTUwR285QnVOM3JmZ1BwNlpBdEQwQ01YdmpCbW43OHNSMVlRamtKM0lQbnlOYmZSU2ZMbGFZR2JWQzREblRNbEx2bHdoZFZvZG9EblRtck9JQmFWSGZIaEVGMGZRX0h2Y0FHVTNRcGxjMS1MZEM2YUVITGgzS3FBdEotc2t0dHFXcmg4WW51dWtoMmdhVmJQdF9EMkt1WGZrOGZ2SUg5Skc0dw?oc=5",
+      "published": "2026-12-30T20:46:08+00:00",
       "via": "aggregated",
-      "score": 91.2,
+      "score": 91.3,
       "breaking": false
     },
     {
-      "headline": "Ex-LSU wing RJ Luis Jr. signs with French pro team after attempted return to college basketball was axed",
+      "headline": "Villanova star Devin Royal suspended indefinitely after 143 mph car chase results in mutiple felony charges",
       "source": "CBS SPORTS",
       "category": "NCAA NEWS",
-      "url": "https://www.cbssports.com/college-basketball/news/rj-luis-jr-lsu-french-pro-team-cholet-basket-will-wade-st-johns/",
-      "published": "2026-12-28T19:52:22+00:00",
+      "url": "https://www.cbssports.com/college-basketball/news/devin-royal-villanova-suspended-indefinitely-arrest-felony-charges-high-speed-car-chase/",
+      "published": "2026-12-29T00:19:15+00:00",
       "via": "direct",
-      "score": 75.6,
+      "score": 88.5,
       "breaking": false
     },
     {
@@ -235,7 +235,7 @@
       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-ole-miss-elite-defense-chris-beard-top-25-and-1/",
       "published": "2026-12-29T17:46:23+00:00",
       "via": "direct",
-      "score": 82.9,
+      "score": 82.3,
       "breaking": false
     },
     {
@@ -245,7 +245,27 @@
       "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-coaches-poll-kentucky-texas-tech-utah-state-drop/",
       "published": "2026-12-28T17:50:33+00:00",
       "via": "direct",
-      "score": 86.9,
+      "score": 86.3,
+      "breaking": false
+    },
+    {
+      "headline": "Ex-LSU wing RJ Luis Jr. signs with French pro team after attempted return to college basketball was axed",
+      "source": "CBS SPORTS",
+      "category": "NCAA NEWS",
+      "url": "https://www.cbssports.com/college-basketball/news/rj-luis-jr-lsu-french-pro-team-cholet-basket-will-wade-st-johns/",
+      "published": "2026-12-28T19:52:22+00:00",
+      "via": "direct",
+      "score": 75.0,
+      "breaking": false
+    },
+    {
+      "headline": "Corey LaJoie returns to NASCAR full-time in 2027",
+      "source": "RACING",
+      "category": "RACING",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaFE0aU1CUXEyNFZkTzhTVEh0ZVFFbTZ0R1VMTXMwMnIydUUtWEtrT2tUdzVZUzgzTWRfdG0xY2tRYjVsRV9jRmw2My1HMmt2anphOUpic09xZnFTNzlaQk5KS082alZkZnVJU2l5RWRQRG92WTZlMlQwM2RjcGNkMnJsNV96YzFRQ1E?oc=5",
+      "published": "2026-12-30T21:31:52+00:00",
+      "via": "aggregated",
+      "score": 89.5,
       "breaking": false
     }
   ]
